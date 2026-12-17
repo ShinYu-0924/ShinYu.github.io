@@ -1,0 +1,313 @@
+{
+  "schema": 2,
+  "profile": {
+    "name": "杜欣育",
+    "english": "SHIN YU",
+    "headline": "用數據與設計，讓行政更有效率。",
+    "tagline": "高等教育行政・專案管理・視覺設計",
+    "intro": "我是杜欣育，畢業於淡江大學教育科技所，現任國立臺北教育大學教育部教學實踐研究計畫北部區域基地專責執行窗口。結合專案管理、研究分析、視覺設計及數位工具應用，將教育現場需求轉化為可執行、可持續的行政支持服務。",
+    "email": "dushinyu@gmail.com",
+    "photo": "portfolio-assets/portrait.webp",
+    "portraitData": "",
+    "skills": [
+      "專案管理",
+      "行政協調",
+      "活動籌辦",
+      "經費核銷",
+      "評鑑支援",
+      "研究方法",
+      "統計分析",
+      "Photoshop",
+      "Illustrator",
+      "Canva",
+      "HTML / CSS",
+      "Excel / SPSS"
+    ],
+    "certificates": [
+      "Adobe Certified Associate（Photoshop，108.06.28）",
+      "NCDA 相關專業證照（正式名稱待確認）"
+    ],
+    "affiliation": "國立臺北教育大學｜研究發展處綜合企劃組",
+    "coreSkills": [
+      "專案管理",
+      "跨校協調",
+      "數位行政",
+      "視覺設計"
+    ]
+  },
+  "metrics": [
+    {
+      "value": "6,404",
+      "unit": "人次",
+      "label": "教師專業成長活動參與",
+      "note": "111–115 年度・66 場主辦活動",
+      "color": "mint"
+    },
+    {
+      "value": "93",
+      "unit": "組",
+      "label": "跨校教師社群獲補助",
+      "note": "113 組申請・471 萬元補助經費",
+      "color": "blue"
+    },
+    {
+      "value": "48",
+      "unit": "所",
+      "label": "大專校院服務範圍",
+      "note": "臺北市、新北市、基隆市、金門縣",
+      "color": "mint"
+    },
+    {
+      "value": "86",
+      "unit": "人次",
+      "label": "教師個別諮詢",
+      "note": "依研究階段及專長媒合導師",
+      "color": "blue"
+    }
+  ],
+  "experience": [
+    {
+      "period": "111.03.01 至今",
+      "organization": "國立臺北教育大學",
+      "role": "計畫專任人員",
+      "description": "教學實踐研究計畫北部區域基地專責執行窗口，負責計畫書撰擬、成果報告、教師支持、跨校社群及活動行政。",
+      "id": "8ce4ae78-c300-477c-a02f-47e525136553"
+    },
+    {
+      "period": "109.07.07–110.08.31",
+      "organization": "擺渡人生設計股份有限公司",
+      "role": "專案經理",
+      "description": "中央及地方政府就業相關專案規劃、量化研究、測驗編制、品質控管與成果分析。"
+    },
+    {
+      "period": "109.01–109.04",
+      "organization": "錦程有限公司",
+      "role": "遊戲企劃專員",
+      "description": "遊戲企劃、跨團隊合作與品質測試。"
+    }
+  ],
+  "education": [
+    {
+      "period": "108.06 畢業",
+      "organization": "淡江大學 教育科技所",
+      "role": "碩士",
+      "description": "教學設計、研究方法、統計分析及多媒體設計。"
+    },
+    {
+      "period": "107.06 畢業",
+      "organization": "淡江大學 教育科技系",
+      "role": "學士",
+      "description": ""
+    }
+  ],
+  "projects": [
+    {
+      "id": "base",
+      "title": "北部區域基地計畫",
+      "category": "專案管理",
+      "period": "111–115 年度",
+      "value": "300 萬",
+      "label": "年度計畫經費約",
+      "description": "教育部教學實踐研究計畫專責執行窗口。依不同校型與教師需求規劃研習、整合跨校資源，並統籌計畫書與成果報告。",
+      "detail": "因應不同教師與校型需求，從主題規劃、講師邀約、跨校協調、活動行政到成果整理，持續推進教師專業支持服務。",
+      "facts": [
+        "服務範圍涵蓋 48 所大專校院",
+        "累計主辦 66 場活動，6,404 參與人次",
+        "年度計畫經費約 300–310 萬元"
+      ]
+    },
+    {
+      "id": "community",
+      "title": "跨校教師社群與諮詢",
+      "category": "資源整合",
+      "period": "111–115 年度",
+      "value": "93 組",
+      "label": "核定社群補助",
+      "description": "負責社群徵件、外部審查、執行管理及核銷規範調整，依教師研究需求媒合諮詢導師。",
+      "detail": "面對各社群行政需求及經費核銷差異，依實際執行情形調整作業流程與規範，兼顧教師需求與經費運用原則。",
+      "facts": [
+        "113 組社群申請，核定 93 組",
+        "社群補助經費累計 471 萬元",
+        "86 人次教師個別諮詢服務"
+      ]
+    },
+    {
+      "id": "conference",
+      "title": "全國性學門成果交流會",
+      "category": "學術活動",
+      "period": "111–115 年度",
+      "value": "1,925",
+      "label": "單屆最高參與人次",
+      "description": "協助教育部專案辦公室辦理5屆成果交流會，涵蓋9個不同學門；支援實體、線上及多場次並行的議程運作。",
+      "detail": "透過議程規劃、人力調度、跨單位協調與即時行政支援維持活動運作；製作具提醒及響鈴功能的線上計時工具，協助工作同仁掌握時程。",
+      "facts": [
+        "近三屆累計 4,761 參與人次",
+        "近三年度整體滿意度 93% 以上",
+        "最高滿意度 97.8%"
+      ]
+    },
+    {
+      "id": "digital",
+      "title": "數位行政與評鑑支援",
+      "category": "數位應用",
+      "period": "現職期間",
+      "value": "數位",
+      "label": "以工具改善行政服務",
+      "description": "維護基地官網，規劃研發處網站無障礙標章申請、修訂網頁程式碼，支援研發處自我評鑑及校級評鑑簡報。",
+      "detail": "將教育科技、多媒體設計與行政需求結合，以資訊整理、視覺傳達、數位工具提升行政服務與溝通效率。",
+      "facts": [
+        "網站維護與逐頁無障礙修訂",
+        "活動計時器：倒數、提醒與響鈴",
+        "活動主視覺、電子報、成果文宣、年節賀卡"
+      ]
+    }
+  ],
+  "works": [
+    {
+      "id": "5989e62b-9289-4de5-a671-a212f24d30aa",
+      "title": "113年度教師節賀卡",
+      "category": "平面設計",
+      "description": "",
+      "link": "",
+      "featured": false,
+      "image": "portfolio-assets/uploads/5989e62b-9289-4de5-a671-a212f24d30aa-809229a8-97e9-40bd-a48f-55580d64d923.webp",
+      "thumbnail": "portfolio-assets/uploads/5989e62b-9289-4de5-a671-a212f24d30aa-809229a8-97e9-40bd-a48f-55580d64d923.webp"
+    },
+    {
+      "id": "onion",
+      "title": "洋蔥藝術展",
+      "category": "平面設計",
+      "description": "以洋蔥切面、留白與字體編排呈現展覽主視覺。",
+      "image": "portfolio-assets/onion.webp",
+      "thumbnail": "portfolio-assets/onion-thumb.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "new-epoch",
+      "title": "新紀元",
+      "category": "平面設計",
+      "description": "字體與標誌設計之作品展示。",
+      "image": "portfolio-assets/new-epoch.webp",
+      "thumbnail": "portfolio-assets/new-epoch-thumb.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "tiger-one",
+      "title": "2022 虎年賀卡・一",
+      "category": "節慶設計",
+      "description": "運用紅色基調與立體文字展現虎年節慶。",
+      "image": "portfolio-assets/tiger-one.webp",
+      "thumbnail": "portfolio-assets/tiger-one-thumb.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "tiger-two",
+      "title": "2022 虎年賀卡・二",
+      "category": "節慶設計",
+      "description": "以中式裝飾與節慶元素呈現新年祝福。",
+      "image": "portfolio-assets/tiger-two.webp",
+      "thumbnail": "portfolio-assets/tiger-two-thumb.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "red-mountain",
+      "title": "赤の藝術",
+      "category": "平面設計",
+      "description": "深色背景與線條構成的視覺作品。",
+      "image": "portfolio-assets/red-mountain.webp",
+      "thumbnail": "portfolio-assets/red-mountain-thumb.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "coconut",
+      "title": "Coconut Exhibition",
+      "category": "平面設計",
+      "description": "以熱帶植物與椰子為主題的視覺設計。",
+      "image": "portfolio-assets/coconut.webp",
+      "thumbnail": "portfolio-assets/coconut-thumb.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "hot-pot",
+      "title": "美味火鍋",
+      "category": "平面設計",
+      "description": "餐飲主題宣傳視覺。",
+      "image": "portfolio-assets/hot-pot.webp",
+      "thumbnail": "portfolio-assets/hot-pot-thumb.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "spider",
+      "title": "Spider 2",
+      "category": "平面設計",
+      "description": "以蜘蛛為主題的海報視覺。",
+      "image": "portfolio-assets/spider.webp",
+      "thumbnail": "portfolio-assets/spider-thumb.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "bathroom",
+      "title": "浴室空間",
+      "category": "3D 建模",
+      "description": "室內空間模型與材質配置。",
+      "image": "portfolio-assets/bathroom.webp",
+      "thumbnail": "portfolio-assets/bathroom-thumb.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "room",
+      "title": "室內空間",
+      "category": "3D 建模",
+      "description": "空間建模與配色呈現。",
+      "image": "portfolio-assets/room.webp",
+      "thumbnail": "portfolio-assets/room-thumb.webp",
+      "link": "",
+      "featured": false
+    }
+  ],
+  "videos": [
+    {
+      "id": "project-dashboard",
+      "title": "Excel 儀表板｜專案管理",
+      "category": "研究分析",
+      "description": "將專案時程、進度、支出比例及滿意度視覺化。",
+      "link": "https://www.youtube.com/watch?v=0dDf6jj-9D8"
+    },
+    {
+      "id": "sales-dashboard",
+      "title": "Excel 儀表板｜銷售分析",
+      "category": "研究分析",
+      "description": "比較不同分店及季度之銷售績效。",
+      "link": "https://www.youtube.com/watch?v=SkqCC9Q6QBI"
+    },
+    {
+      "id": "documentary",
+      "title": "影音紀錄｜不只是破銅爛鐵",
+      "category": "多媒體應用",
+      "description": "透過影像紀錄街頭藝人追尋夢想的故事。",
+      "link": "https://www.youtube.com/watch?v=qQfogrBcG4Q"
+    },
+    {
+      "id": "learning",
+      "title": "數位教材｜機器工廠",
+      "category": "教學設計",
+      "description": "與瑞芳高工合作，將高職統計知識融入遊戲式數位教材。",
+      "link": "https://www.youtube.com/watch?v=zgTFLT4-hOM"
+    }
+  ],
+  "projectPage": {
+    "title": "執行成果",
+    "subtitle": "111-115年度教育部教學實踐研究計畫北區基地計畫",
+    "caseTitle": "專案執行案例",
+    "note": "量化數據為北部區域基地整體執行成果。"
+  }
+}
