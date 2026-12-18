@@ -3,13 +3,20 @@
   "profile": {
     "name": "杜欣育",
     "english": "SHIN YU",
-    "headline": "以數位優化流程，以設計提升溝通。",
-    "tagline": "教育行政・專案管理・視覺設計",
-    "intro": "我是杜欣育，畢業於淡江大學教育科技所，現任國立臺北教育大學之教育部教學實踐研究計畫北部區域基地專責執行窗口。結合專案管理、研究分析、視覺設計及數位工具應用，將教育現場需求轉化為可執行、可持續的行政支持服務。",
+    "headline": "用數據與設計，讓行政更有效率。",
+    "tagline": "高等教育行政・專案管理・視覺設計",
+    "intro": "我是杜欣育，畢業於淡江大學教育科技所，現任國立臺北教育大學教育部教學實踐研究計畫北部區域基地專責執行窗口。結合專案管理、研究分析、視覺設計及數位工具應用，將教育現場需求轉化為可執行、可持續的行政支持服務。",
     "email": "dushinyu@gmail.com",
     "photo": "portfolio-assets/portrait.webp",
     "portraitData": "",
     "skills": [
+      "專案管理",
+      "行政協調",
+      "活動籌辦",
+      "經費核銷",
+      "評鑑支援",
+      "研究方法",
+      "統計分析",
       "Photoshop",
       "Illustrator",
       "Canva",
@@ -20,70 +27,66 @@
       "Adobe Certified Associate（Photoshop，108.06.28）",
       "NCDA 相關專業證照（正式名稱待確認）"
     ],
-    "affiliation": "國立臺北教育大學｜計畫專任人員",
+    "coverName": "Shin Yu",
+    "coverSubtitle": "I'm a passionate project manager from Keelung",
+    "coverEmphasis": "project manager",
+    "affiliation": "國立臺北教育大學｜研究發展處綜合企劃組",
     "coreSkills": [
       "專案管理",
       "跨校協調",
       "數位行政",
       "視覺設計"
-    ],
-    "coverName": "Shin Yu",
-    "coverSubtitle": "I connect project management, visual design, and digital innovation.",
-    "coverEmphasis": "project management"
+    ]
   },
   "metrics": [
     {
       "value": "48",
-      "unit": "所大專校院",
-      "label": "󠀠輔導範圍",
-      "note": "涵蓋臺北市、新北市、基隆市及金門縣",
-      "color": "mint",
-      "id": "396de231-c370-495d-9541-78cfc0178e2f"
+      "unit": "所",
+      "label": "大專校院服務範圍",
+      "note": "臺北市、新北市、基隆市、金門縣",
+      "color": "mint"
     },
     {
       "value": "6,404",
       "unit": "人次",
-      "label": "教師專業成長活動",
-      "note": "111-115年度累計辦理66場教師專業成長活動，達6,404參與人次。",
-      "color": "blue",
-      "id": "6c4aeaa3-81ae-4c1e-983a-48733bc902e5"
+      "label": "教師專業成長活動參與",
+      "note": "111–115 年度・66 場主辦活動",
+      "color": "mint"
     },
     {
       "value": "93",
       "unit": "組",
       "label": "跨校教師社群獲補助",
-      "note": "受理113組申請、核定補助93組，補助經費達471萬元",
+      "note": "受理113組申請、核定補助93組，依社群執行情形調整行政流程及核銷規範，兼顧教師需求與經費運用效益",
       "color": "blue",
-      "id": "b8d66432-7c5d-48f8-aad6-728fdac97fc8"
+      "id": "1ed17eca-3526-42ae-ae3a-d1df0d572f9b"
     },
     {
       "value": "86",
       "unit": "人次",
-      "label": "教師個別諮詢服務",
-      "note": "針對教師個別研究需求，則依其專長及研究發展階段媒合適切的諮詢導師",
-      "color": "mint",
-      "id": "28404afc-9b30-4807-88c9-ec6b690778b1"
+      "label": "教師個別諮詢",
+      "note": "依研究階段及專長媒合導師",
+      "color": "blue"
     }
   ],
   "experience": [
     {
       "period": "111.03.01 至今",
       "organization": "國立臺北教育大學",
-      "role": "計畫專任人員",
-      "description": "教學實踐研究計畫北部區域基地專責執行窗口，負責計畫書撰擬、成果報告、教師支持、跨校社群及活動行政。",
-      "id": "8ce4ae78-c300-477c-a02f-47e525136553"
+      "role": "研究發展處綜合企劃組｜計畫專任人員",
+      "description": "擔任教育部教學實踐研究計畫北部區域基地專責執行窗口\n撰擬年度計畫書、彙整成果報告與控管執行進度\n規劃教師專業成長活動、辦理跨校合作與個別諮詢媒合\n管理跨校教師社群徵件、外部審查及經費核銷\n協辦全國性學門成果交流會，協調人力與行政支援\n維護網站、製作宣傳文宣並支援校級及處級評鑑"
     },
     {
       "period": "109.07.07–110.08.31",
       "organization": "擺渡人生設計股份有限公司",
       "role": "專案經理",
-      "description": "中央及地方政府就業相關專案規劃、量化研究、測驗編制、品質控管與成果分析。"
+      "description": "規劃及執行中央與地方政府就業相關專案\n辦理量化研究、測驗編制與成果分析\n控管專案進度與品質，協調跨單位合作"
     },
     {
       "period": "109.01–109.04",
       "organization": "錦程有限公司",
       "role": "遊戲企劃專員",
-      "description": "遊戲企劃、跨團隊合作與品質測試。"
+      "description": "遊戲企劃與包裝構想撰寫\n與美術、程式等團隊跨部門溝通協作\n執行品質測試（QA），回報漏洞與錯誤"
     }
   ],
   "education": [
@@ -108,7 +111,7 @@
       "period": "111–115 年度",
       "value": "300 萬",
       "label": "年度計畫經費約",
-      "description": "教育部教學實踐研究計畫專責執行窗口。依不同校型與教師需求規劃研習、整合跨校資源，並統籌計畫書與成果報告。",
+      "description": "年度計畫書撰擬、活動規劃、成果報告與跨校資源整合，每年計畫經費約300至310萬元。",
       "detail": "因應不同教師與校型需求，從主題規劃、講師邀約、跨校協調、活動行政到成果整理，持續推進教師專業支持服務。",
       "facts": [
         "服務範圍涵蓋 48 所大專校院",
@@ -123,7 +126,7 @@
       "period": "111–115 年度",
       "value": "93 組",
       "label": "核定社群補助",
-      "description": "負責社群徵件、外部審查、執行管理及核銷規範調整，依教師研究需求媒合諮詢導師。",
+      "description": "社群徵件、外部審查、執行與核銷管理，並依教師研究需求媒合諮詢導師。",
       "detail": "面對各社群行政需求及經費核銷差異，依實際執行情形調整作業流程與規範，兼顧教師需求與經費運用原則。",
       "facts": [
         "113 組社群申請，核定 93 組",
@@ -138,7 +141,7 @@
       "period": "111–115 年度",
       "value": "1,925",
       "label": "單屆最高參與人次",
-      "description": "協助教育部專案辦公室辦理5屆成果交流會，涵蓋9個不同學門；支援實體、線上及多場次並行的議程運作。",
+      "description": "協辦五屆實體及線上學術活動，涵蓋9個不同學門，單屆最高1,925人次；近三年度整體滿意度均達93%以上。",
       "detail": "透過議程規劃、人力調度、跨單位協調與即時行政支援維持活動運作；製作具提醒及響鈴功能的線上計時工具，協助工作同仁掌握時程。",
       "facts": [
         "近三屆累計 4,761 參與人次",
@@ -153,7 +156,7 @@
       "period": "現職期間",
       "value": "數位",
       "label": "以工具改善行政服務",
-      "description": "維護基地官網，規劃研發處網站無障礙標章申請、修訂網頁程式碼，支援研發處自我評鑑及校級評鑑簡報。",
+      "description": "網站無障礙修訂、活動計時器、研發處自我評鑑、校級評鑑簡報及視覺傳達。",
       "detail": "將教育科技、多媒體設計與行政需求結合，以資訊整理、視覺傳達、數位工具提升行政服務與溝通效率。",
       "facts": [
         "網站維護與逐頁無障礙修訂",
@@ -164,134 +167,14 @@
   ],
   "works": [
     {
-      "id": "e4551959-30ab-44fc-8fb7-25a5cee1dc95",
-      "title": "114年國曆新年賀卡",
+      "id": "butterfly",
+      "title": "蝴蝶效應",
       "category": "平面設計",
-      "description": "",
-      "image": "portfolio-assets/uploads/e4551959-30ab-44fc-8fb7-25a5cee1dc95.webp",
-      "thumbnail": "portfolio-assets/uploads/e4551959-30ab-44fc-8fb7-25a5cee1dc95.webp",
+      "description": "以蝴蝶意象呈現主題視覺，運用深色與青綠光影。",
+      "image": "portfolio-assets/butterfly.webp",
+      "thumbnail": "portfolio-assets/butterfly-thumb.webp",
       "link": "",
-      "featured": false
-    },
-    {
-      "id": "a70e98a5-d5e4-4cc2-8ba2-9cf792d04094",
-      "title": "114年國曆新年賀卡",
-      "category": "平面設計",
-      "description": "",
-      "image": "portfolio-assets/uploads/a70e98a5-d5e4-4cc2-8ba2-9cf792d04094.webp",
-      "thumbnail": "portfolio-assets/uploads/a70e98a5-d5e4-4cc2-8ba2-9cf792d04094.webp",
-      "link": "",
-      "featured": false
-    },
-    {
-      "id": "a2a0ff6a-efed-4d1f-aa55-e86547efa0ae",
-      "title": "114年教師節賀卡",
-      "category": "平面設計",
-      "description": "",
-      "image": "portfolio-assets/uploads/a2a0ff6a-efed-4d1f-aa55-e86547efa0ae.webp",
-      "thumbnail": "portfolio-assets/uploads/a2a0ff6a-efed-4d1f-aa55-e86547efa0ae.webp",
-      "link": "",
-      "featured": false
-    },
-    {
-      "id": "5a41f7ca-a19b-4e97-93ce-e5c0639b5b20",
-      "title": "114年教師節賀卡",
-      "category": "平面設計",
-      "description": "",
-      "image": "portfolio-assets/uploads/5a41f7ca-a19b-4e97-93ce-e5c0639b5b20.webp",
-      "thumbnail": "portfolio-assets/uploads/5a41f7ca-a19b-4e97-93ce-e5c0639b5b20.webp",
-      "link": "",
-      "featured": false
-    },
-    {
-      "id": "8417b462-c0f6-4cce-8c96-718dd20e3c05",
-      "title": "114年中秋節賀卡",
-      "category": "平面設計",
-      "description": "",
-      "image": "portfolio-assets/uploads/8417b462-c0f6-4cce-8c96-718dd20e3c05.webp",
-      "thumbnail": "portfolio-assets/uploads/8417b462-c0f6-4cce-8c96-718dd20e3c05.webp",
-      "link": "",
-      "featured": false
-    },
-    {
-      "id": "f66a57a7-554c-4969-aed0-3965533989ec",
-      "title": "114年中秋節賀卡",
-      "category": "平面設計",
-      "description": "",
-      "image": "portfolio-assets/uploads/f66a57a7-554c-4969-aed0-3965533989ec.webp",
-      "thumbnail": "portfolio-assets/uploads/f66a57a7-554c-4969-aed0-3965533989ec.webp",
-      "link": "",
-      "featured": false
-    },
-    {
-      "id": "cefabe66-9082-4acc-8633-d32e7c6429f0",
-      "title": "114年父親節賀卡",
-      "category": "平面設計",
-      "description": "",
-      "image": "portfolio-assets/uploads/cefabe66-9082-4acc-8633-d32e7c6429f0.webp",
-      "thumbnail": "portfolio-assets/uploads/cefabe66-9082-4acc-8633-d32e7c6429f0.webp",
-      "link": "",
-      "featured": false
-    },
-    {
-      "id": "762fa68a-7fa3-48f8-a4c1-d95e4215bbd3",
-      "title": "114年父親節賀卡",
-      "category": "平面設計",
-      "description": "",
-      "image": "portfolio-assets/uploads/762fa68a-7fa3-48f8-a4c1-d95e4215bbd3.webp",
-      "thumbnail": "portfolio-assets/uploads/762fa68a-7fa3-48f8-a4c1-d95e4215bbd3.webp",
-      "link": "",
-      "featured": false
-    },
-    {
-      "id": "f1e510f4-1b6c-4e2b-b2d1-8a78df3badb8",
-      "title": "114年母親節賀卡",
-      "category": "平面設計",
-      "description": "",
-      "image": "portfolio-assets/uploads/f1e510f4-1b6c-4e2b-b2d1-8a78df3badb8.webp",
-      "thumbnail": "portfolio-assets/uploads/f1e510f4-1b6c-4e2b-b2d1-8a78df3badb8.webp",
-      "link": "",
-      "featured": false
-    },
-    {
-      "id": "aa904e9f-d795-4462-8350-55bce2e6c57e",
-      "title": "113年國曆新年賀卡",
-      "category": "平面設計",
-      "description": "",
-      "link": "",
-      "featured": false,
-      "image": "portfolio-assets/uploads/aa904e9f-d795-4462-8350-55bce2e6c57e-d75ab0af-9f71-4abb-b135-46c7dc1fa634.webp",
-      "thumbnail": "portfolio-assets/uploads/aa904e9f-d795-4462-8350-55bce2e6c57e-d75ab0af-9f71-4abb-b135-46c7dc1fa634.webp"
-    },
-    {
-      "id": "a236e6ba-4a22-4cfb-943d-d5aedaa75d35",
-      "title": "113年中秋節賀卡",
-      "category": "平面設計",
-      "description": "",
-      "link": "",
-      "featured": false,
-      "image": "portfolio-assets/uploads/a236e6ba-4a22-4cfb-943d-d5aedaa75d35-1c985c23-f2eb-4fd1-aa6e-57e23186071a.webp",
-      "thumbnail": "portfolio-assets/uploads/a236e6ba-4a22-4cfb-943d-d5aedaa75d35-1c985c23-f2eb-4fd1-aa6e-57e23186071a.webp"
-    },
-    {
-      "id": "9442d0cf-a508-4de1-bf3d-7886a84da116",
-      "title": "113年聖誕節賀卡",
-      "category": "平面設計",
-      "description": "",
-      "link": "",
-      "featured": false,
-      "image": "portfolio-assets/uploads/9442d0cf-a508-4de1-bf3d-7886a84da116-76412a3e-f176-4185-ab60-1ca1c0ba6e03.webp",
-      "thumbnail": "portfolio-assets/uploads/9442d0cf-a508-4de1-bf3d-7886a84da116-76412a3e-f176-4185-ab60-1ca1c0ba6e03.webp"
-    },
-    {
-      "id": "5989e62b-9289-4de5-a671-a212f24d30aa",
-      "title": "113年教師節賀卡",
-      "category": "平面設計",
-      "description": "",
-      "link": "",
-      "featured": false,
-      "image": "portfolio-assets/uploads/5989e62b-9289-4de5-a671-a212f24d30aa-809229a8-97e9-40bd-a48f-55580d64d923.webp",
-      "thumbnail": "portfolio-assets/uploads/5989e62b-9289-4de5-a671-a212f24d30aa-809229a8-97e9-40bd-a48f-55580d64d923.webp"
+      "featured": true
     },
     {
       "id": "onion",
@@ -340,6 +223,16 @@
       "description": "深色背景與線條構成的視覺作品。",
       "image": "portfolio-assets/red-mountain.webp",
       "thumbnail": "portfolio-assets/red-mountain-thumb.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "coconut",
+      "title": "Coconut Exhibition",
+      "category": "平面設計",
+      "description": "以熱帶植物與椰子為主題的視覺設計。",
+      "image": "portfolio-assets/coconut.webp",
+      "thumbnail": "portfolio-assets/coconut-thumb.webp",
       "link": "",
       "featured": false
     },
@@ -428,7 +321,7 @@
     "secondary": "#A4CCE7",
     "surface": "#101D22",
     "radius": 14,
-    "columns": 3,
+    "columns": 4,
     "cases": "lines",
     "cover": "original",
     "spacing": "balanced"
