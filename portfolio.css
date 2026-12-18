@@ -229,3 +229,57 @@ body.gallery-is-open{overflow:hidden}
 .contact-extra{margin-top:10px;font-size:15px}
 @media(max-width:780px){.studio-public .resume-grid{grid-template-columns:1fr;gap:25px}.studio-public .work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.studio-public .case-grid{grid-template-columns:1fr}}
 @media(max-width:470px){.studio-public .work-grid{grid-template-columns:1fr}}
+
+
+/* Detail-first portfolio viewer: original card layout is preserved. */
+.studio-public .work-img{position:relative}
+.work-zoom-hint{position:absolute;right:12px;bottom:12px;pointer-events:none;background:rgba(8,25,32,.85);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:7px 12px;font-size:13px;font-weight:700;line-height:1.2;opacity:0;transform:translateY(4px);transition:opacity .18s,transform .18s}
+.work:hover .work-zoom-hint,.work:focus-visible .work-zoom-hint{opacity:1;transform:none}
+.gallery-dialog .gallery-viewer{grid-template-rows:auto auto minmax(0,1fr) auto auto}
+.gallery-dialog .gallery-top{grid-row:1}
+.gallery-dialog .gallery-toolbox{grid-row:2;grid-column:1}
+.gallery-dialog .gallery-stage{grid-row:3}
+.gallery-dialog .gallery-caption{grid-row:4}
+.gallery-dialog .gallery-thumbs{grid-row:5}
+.gallery-toolbox{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding:10px 20px;background:#15232a;border-bottom:1px solid #344a52;color:#c8dedf}
+.gallery-tool-hint{font-size:13px;letter-spacing:.01em;color:#a9c1c7}
+.gallery-zoom-actions{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.gallery-zoom-actions .gallery-control{min-height:36px;padding:6px 11px;border-radius:7px;white-space:nowrap;font-size:13px}
+.gallery-zoom-actions .gallery-tool{min-width:38px;padding:4px 8px;font-size:22px;line-height:1}
+.gallery-zoom-level{min-width:54px;text-align:center;color:#fff;font-weight:760;font-variant-numeric:tabular-nums;font-size:13px}
+.gallery-zoom-actions .gallery-original[hidden]{display:none}
+.gallery-zoom-actions .gallery-original{text-decoration:none}
+.gallery-zoom-actions .gallery-control[aria-pressed="true"]{border-color:#7ec6b9;background:#2b5353;color:#f4fffd}
+.gallery-dialog .gallery-stage{display:block;position:relative;overflow:hidden;touch-action:none}
+.gallery-dialog .gallery-picture{width:100%;height:100%;padding:0;touch-action:none;cursor:zoom-in;position:relative}
+.gallery-dialog .gallery-picture.is-zoomed{cursor:grab}
+.gallery-dialog .gallery-picture.is-zoomed:active{cursor:grabbing}
+.gallery-dialog .gallery-picture img{display:block;width:100%;height:100%;object-fit:contain;transform-origin:center center;will-change:transform;transition:none;pointer-events:auto}
+.gallery-dialog .gallery-direction{position:absolute;top:50%;transform:translateY(-50%);z-index:2;opacity:.78}
+.gallery-dialog .gallery-prev{left:10px}
+.gallery-dialog .gallery-next{right:10px}
+.gallery-dialog .gallery-direction:hover,.gallery-dialog .gallery-direction:focus-visible{opacity:1}
+.gallery-dialog.gallery-focus .gallery-caption,.gallery-dialog.gallery-focus .gallery-thumbs{display:none}
+.gallery-dialog.gallery-focus .gallery-viewer{grid-template-rows:auto auto minmax(0,1fr)}
+.gallery-dialog:fullscreen,.gallery-dialog.gallery-fullscreen-fallback{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;border:0;border-radius:0;margin:0;inset:0}
+.gallery-dialog:fullscreen .gallery-stage,.gallery-dialog.gallery-fullscreen-fallback .gallery-stage{background:#070b0f}
+@media (max-width:760px){
+ .gallery-toolbox{padding:7px 10px;justify-content:center}
+ .gallery-tool-hint{display:none}
+ .gallery-zoom-actions{width:100%;justify-content:center;gap:5px}
+ .gallery-zoom-actions .gallery-control{padding:5px 8px;font-size:12px}
+ .gallery-zoom-actions .gallery-tool{font-size:21px;min-width:36px}
+ .gallery-zoom-level{min-width:45px}
+ .work-zoom-hint{opacity:1;transform:none;right:9px;bottom:9px;font-size:12px;padding:6px 9px}
+}
+@media (max-width:430px){
+ .gallery-dialog .gallery-top{padding:8px 10px}
+ .gallery-top h2{font-size:16px}
+ .gallery-zoom-actions .gallery-reset{display:none}
+ .gallery-zoom-actions .gallery-original{display:none}
+ .gallery-zoom-actions .gallery-focus-btn{font-size:11px}
+ .gallery-dialog .gallery-direction{width:32px;height:42px}
+ .gallery-dialog .gallery-prev{left:3px}
+ .gallery-dialog .gallery-next{right:3px}
+}
+@media(prefers-reduced-motion:reduce){.work-zoom-hint{transition:none}}
