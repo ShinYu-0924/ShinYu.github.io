@@ -325,17 +325,17 @@
     "note": "量化數據為北部區域基地整體執行成果。"
   },
   "theme": {
-    "preset": "c",
-    "background": "#F8F5EE",
-    "text": "#2D2B2A",
-    "accent": "#9B5744",
-    "secondary": "#E5D7C5",
-    "surface": "#FCFAF4",
-    "radius": 2,
-    "columns": 2,
-    "cases": "cards",
-    "cover": "brush",
-    "spacing": "airy"
+    "preset": "h",
+    "background": "#101D22",
+    "text": "#F5FAF9",
+    "accent": "#A6DFCB",
+    "secondary": "#A4CCE7",
+    "surface": "#101D22",
+    "radius": 14,
+    "columns": 3,
+    "cases": "lines",
+    "cover": "original",
+    "spacing": "balanced"
   },
   "contact": {
     "title": "保持聯繫",
