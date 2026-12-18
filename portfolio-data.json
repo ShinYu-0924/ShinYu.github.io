@@ -323,5 +323,28 @@
     "subtitle": "111-115年度教育部教學實踐研究計畫北區基地計畫",
     "caseTitle": "專案執行案例",
     "note": "量化數據為北部區域基地整體執行成果。"
+  },
+  "theme": {
+    "preset": "c",
+    "background": "#F8F5EE",
+    "text": "#2D2B2A",
+    "accent": "#9B5744",
+    "secondary": "#E5D7C5",
+    "surface": "#FCFAF4",
+    "radius": 2,
+    "columns": 2,
+    "cases": "cards",
+    "cover": "original",
+    "spacing": "airy"
+  },
+  "contact": {
+    "title": "保持聯繫",
+    "intro": "歡迎交流高等教育行政、專案管理與數位設計。",
+    "emailLabel": "電子郵件聯繫",
+    "showEmail": true,
+    "displayEmail": false,
+    "phone": "",
+    "location": "",
+    "links": []
   }
 }
