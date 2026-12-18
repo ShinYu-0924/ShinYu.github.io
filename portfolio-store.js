@@ -11,7 +11,7 @@ window.PortfolioStore=(()=> {
  const THEMES={
   h:{preset:'h',background:'#101D22',text:'#F5FAF9',accent:'#A6DFCB',secondary:'#A4CCE7',surface:'#101D22',radius:14,columns:4,cases:'lines',cover:'original',spacing:'balanced'},
   b:{preset:'b',background:'#121C2C',text:'#EEF5F7',accent:'#B5E8D0',secondary:'#A4CCE7',surface:'#1B2A3D',radius:18,columns:4,cases:'cards',cover:'original',spacing:'balanced'},
-  c:{preset:'c',background:'#F8F5EE',text:'#2D2B2A',accent:'#9B5744',secondary:'#E5D7C5',surface:'#FCFAF4',radius:2,columns:3,cases:'lines',cover:'original',spacing:'airy'}
+  c:{preset:'c',background:'#F8F5EE',text:'#2D2B2A',accent:'#9B5744',secondary:'#E5D7C5',surface:'#FCFAF4',radius:2,columns:3,cases:'lines',cover:'brush',spacing:'airy'}
  };
  const CONTACT={title:'保持聯繫',intro:'歡迎交流高等教育行政、專案管理與數位設計。',emailLabel:'電子郵件聯繫',showEmail:true,displayEmail:false,phone:'',location:'',links:[]};
  const hex=x=>typeof x==='string'&&/^#[0-9a-f]{6}$/i.test(x);
@@ -20,7 +20,8 @@ window.PortfolioStore=(()=> {
   const source=raw&&typeof raw==='object'?raw:{};
   const preset=Object.hasOwn(THEMES,source.preset)?source.preset:'h',base=themeDefaults(preset);
   for(const key of ['background','text','accent','secondary','surface'])if(hex(source[key]))base[key]=source[key].toUpperCase();
-  for(const [k,values] of Object.entries({radius:[0,2,8,14,18,24],columns:[2,3,4],cases:['lines','cards','list'],cover:['original','theme'],spacing:['compact','balanced','airy']}))if(values.includes(source[k]))base[k]=source[k];
+  for(const [k,values] of Object.entries({radius:[0,2,8,14,18,24],columns:[2,3,4],cases:['lines','cards','list'],cover:['original','brush','theme'],spacing:['compact','balanced','airy']}))if(values.includes(source[k]))base[k]=source[k];
+  if(preset==='c'&&base.cover==='original')base.cover='brush';
   return base
  }
  function luminance(color){const c=color.slice(1).match(/../g).map(x=>parseInt(x,16)/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4);return .2126*c[0]+.7152*c[1]+.0722*c[2]}

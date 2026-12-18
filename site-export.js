@@ -26,7 +26,7 @@ window.SiteExport=(()=>{
   const end=new Uint8Array(22),e=new DataView(end.buffer);e.setUint32(0,0x06054b50,true);e.setUint16(8,entries.size,true);e.setUint16(10,entries.size,true);e.setUint32(12,dirSize,true);e.setUint32(16,offset,true);
   return new Blob([...local,...central,end],{type:'application/zip'});
  }
- const scripts=['index.html','portfolio.css','portfolio.js','portfolio-store.js','admin.html','admin.css','admin.js','site-export.js','github-publish.js'];
+ const scripts=['index.html','portfolio.css','portfolio.js','portfolio-store.js','admin.html','admin.css','admin.js','site-export.js','github-publish.js','GITHUB-PAGES-GUIDE.md'];
  const validAsset=p=>typeof p==='string'&&/^portfolio-assets\/[a-zA-Z0-9_./-]+\.webp$/.test(p)&&!p.includes('..');
  // Convert draft images into real image files, so index.html works after upload.
  function prepare(source){

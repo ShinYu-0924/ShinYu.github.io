@@ -4,7 +4,10 @@ const S=window.PortfolioStore, Export=window.SiteExport, GH=window.GitHubPublish
 const q=s=>document.querySelector(s),panel=q('#panel'),status=q('#save-status'),edit=q('#edit-dialog'),pub=q('#publish-dialog');
 const escape=v=>String(v??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
 let data,tab='overview',filter='',category='all',queue=Promise.resolve(),editing=null,uploaded=null,exporting=false,publishing=false,publishResult=null;
-let settings={branch:"master",folder:""};
+let settings={branch:"master",folder:""},checkedSource=null,checking=false;
+try{const saved=JSON.parse(localStorage.getItem('shinyu-github-settings')||'null');if(saved&&typeof saved.branch==='string'&&['','docs'].includes(saved.folder))settings=saved;publishResult=JSON.parse(localStorage.getItem('shinyu-last-publish')||'null')}catch{}
+const persistSettings=()=>{try{localStorage.setItem('shinyu-github-settings',JSON.stringify(settings))}catch{}};
+const persistResult=()=>{try{localStorage.setItem('shinyu-last-publish',JSON.stringify(publishResult))}catch{}};
 let baseline;let themeReadyHandler;
 try{baseline=await S.baseline();data=S.validate((await S.read())||baseline)}catch(e){panel.innerHTML='<h1>無法載入資料</h1><p>'+escape(e.message)+'</p>';status.textContent='載入失敗';return}
 function save(){status.textContent='儲存中…';const snapshot=S.clone(data);queue=queue.catch(()=>{}).then(()=>S.write(snapshot));queue.then(()=>status.textContent='本機草稿已儲存',e=>status.textContent='草稿儲存失敗：'+e.message);return queue}
@@ -21,14 +24,14 @@ function qualificationsAdmin(){return '<div class="panel-title admin-section-tit
   '<div class="panel-title admin-section-title"><h2>專業證照</h2>'+btn('＋ 新增證照','new','primary','data-type="certificates"')+'</div><div class="list resume-admin-list">'+rows('certificates')+'</div>'}
 const themePresets=[['h','H 版｜青綠湖藍','雙色簡約・非卡片式專案版面'],['b','B 版｜科技卡片風','深藍底色・圓角區塊／卡片'],['c','C 版｜文創藝廊風','米白暖色・編輯式展覽排版']];
 const colors=[['background','背景色'],['text','文字色'],['accent','主色'],['secondary','第二色'],['surface','卡片底色']];
-const themeControls=[['radius','卡片圓角',[[0,'直角'],[2,'微圓角'],[8,'小圓角'],[14,'適中'],[18,'大圓角'],[24,'柔和大圓角']]],['columns','作品欄數（桌面）',[[2,'兩欄'],[3,'三欄'],[4,'四欄']]],['cases','專案案例排版',[['lines','雙欄編輯式'],['cards','雙欄卡片式'],['list','直式清單']]],['cover','首頁封面',[['original','保留原版黑底青綠封面'],['theme','依主題展示照片及作品']]],['spacing','頁面留白',[['compact','緊湊'],['balanced','標準'],['airy','寬敞']]]];
+const themeControls=[['radius','卡片圓角',[[0,'直角'],[2,'微圓角'],[8,'小圓角'],[14,'適中'],[18,'大圓角'],[24,'柔和大圓角']]],['columns','作品欄數（桌面）',[[2,'兩欄'],[3,'三欄'],[4,'四欄']]],['cases','專案案例排版',[['lines','雙欄編輯式'],['cards','雙欄卡片式'],['list','直式清單']]],['cover','首頁封面',[['original','原版黑底青綠封面（H／B）'],['brush','主題配色筆刷封面'],['theme','依主題展示照片及作品']]],['spacing','頁面留白',[['compact','緊湊'],['balanced','標準'],['airy','寬敞']]]];
 function themePanel(){
   let draft=S.normalizeTheme(data.theme);
   panel.innerHTML=title('頁面風格設定','選擇預設風格或自行調整配色、欄數、圓角與版面。右側預覽不會直接修改公開網站。')+
-  '<div class="theme-editor"><div class="card theme-setting"><h2>網站風格</h2><div class="theme-presets">'+themePresets.map(([key,name,desc])=>{const t=S.themeDefaults(key);return '<button type="button" class="theme-choice" data-preset-choice="'+key+'" aria-pressed="'+(draft.preset===key)+'"><div class="theme-mini" style="--mini-bg:'+t.background+';--mini-ink:'+t.text+';--mini-accent:'+t.accent+';--mini-secondary:'+t.secondary+';--mini-surface:'+t.surface+';--mini-radius:'+t.radius+'px"><i></i><div class="theme-mini-body"><div><b></b><small></small><small></small></div><div><b></b><b></b></div></div><div class="theme-mini-works"><i></i><i></i><i></i></div></div><strong>'+name+'</strong><span>'+desc+'</span></button>'}).join('')+'</div><form id="theme-form"><h2>自訂配色</h2><div class="theme-colors">'+colors.map(([key,label])=>'<div class="color-field"><label for="theme-'+key+'">'+label+'</label><div><input type="color" id="theme-'+key+'" data-color="'+key+'" value="'+draft[key]+'"><input aria-label="'+label+'十六進位色碼" data-hex="'+key+'" value="'+draft[key]+'" maxlength="7" spellcheck="false"></div></div>').join('')+'</div><p id="theme-contrast" role="status" class="theme-contrast"></p><h2>版面與展示</h2><div class="theme-layout-fields">'+themeControls.map(([key,label,opts])=>'<div class="field"><label for="theme-'+key+'">'+label+'</label><select id="theme-'+key+'" name="'+key+'">'+opts.map(([v,n])=>'<option value="'+v+'" '+(draft[key]===v?'selected':'')+'>'+n+'</option>').join('')+'</select></div>').join('')+'</div><div class="theme-save-actions"><button type="submit" class="btn primary">儲存風格草稿</button><button type="button" class="btn secondary" id="theme-reset">還原所選風格預設值</button></div><p id="theme-save-note" role="status" class="preview-note"></p></form></div><div class="card theme-preview"><div class="theme-preview-head"><div><h2>即時預覽</h2><p>使用目前網站草稿內容，可預覽不同頁面。</p></div><a class="btn secondary small" href="index.html?draft=1" target="_blank" rel="noopener" id="theme-open">開啟已儲存草稿</a></div><div class="theme-preview-tabs" aria-label="預覽頁面">'+[['home','Home'],['about','About'],['resume','Resume'],['projects','Projects'],['portfolio','Portfolio'],['contact','Contact']].map(([id,n])=>'<button type="button" data-preview-page="'+id+'" aria-pressed="'+(id==='about')+'">'+n+'</button>').join('')+'</div><iframe id="theme-frame" src="index.html?draft=1#about" title="作品集風格即時預覽"></iframe></div></div>';
+  '<div class="theme-editor"><div class="card theme-setting"><h2>網站風格</h2><div class="theme-presets">'+themePresets.map(([key,name,desc])=>{const t=S.themeDefaults(key);return '<button type="button" class="theme-choice" data-preset-choice="'+key+'" aria-pressed="'+(draft.preset===key)+'"><div class="theme-mini" style="--mini-bg:'+t.background+';--mini-ink:'+t.text+';--mini-accent:'+t.accent+';--mini-secondary:'+t.secondary+';--mini-surface:'+t.surface+';--mini-radius:'+t.radius+'px"><i></i><div class="theme-mini-body"><div><b></b><small></small><small></small></div><div><b></b><b></b></div></div><div class="theme-mini-works"><i></i><i></i><i></i></div></div><strong>'+name+'</strong><span>'+desc+'</span></button>'}).join('')+'</div><form id="theme-form"><h2>自訂配色</h2><div class="theme-colors">'+colors.map(([key,label])=>'<div class="color-field"><label for="theme-'+key+'">'+label+'</label><div><input type="color" id="theme-'+key+'" data-color="'+key+'" value="'+draft[key]+'"><input aria-label="'+label+'十六進位色碼" data-hex="'+key+'" value="'+draft[key]+'" maxlength="7" spellcheck="false"></div></div>').join('')+'</div><p id="theme-contrast" role="status" class="theme-contrast"></p><h2>版面與展示</h2><p class="preview-note">主題配色筆刷封面沿用原版構圖，並依背景色、主色、第二色與文字色變換；C 版預設使用此模式。</p><div class="theme-layout-fields">'+themeControls.map(([key,label,opts])=>'<div class="field"><label for="theme-'+key+'">'+label+'</label><select id="theme-'+key+'" name="'+key+'">'+opts.map(([v,n])=>'<option value="'+v+'" '+(draft[key]===v?'selected':'')+'>'+n+'</option>').join('')+'</select></div>').join('')+'</div><div class="theme-save-actions"><button type="submit" class="btn primary">儲存風格草稿</button><button type="button" class="btn secondary" id="theme-reset">還原所選風格預設值</button></div><p id="theme-save-note" role="status" class="preview-note"></p></form></div><div class="card theme-preview"><div class="theme-preview-head"><div><h2>即時預覽</h2><p>使用目前網站草稿內容，可預覽不同頁面。</p></div><a class="btn secondary small" href="index.html?draft=1" target="_blank" rel="noopener" id="theme-open">開啟已儲存草稿</a></div><div class="theme-preview-tabs" aria-label="預覽頁面">'+[['home','Home'],['about','About'],['resume','Resume'],['projects','Projects'],['portfolio','Portfolio'],['contact','Contact']].map(([id,n])=>'<button type="button" data-preview-page="'+id+'" aria-pressed="'+(id==='about')+'">'+n+'</button>').join('')+'</div><iframe id="theme-frame" src="index.html?draft=1#about" title="作品集風格即時預覽"></iframe></div></div>';
  const frame=q('#theme-frame'),form=q('#theme-form');let page='about';
  const send=()=>{frame.contentWindow?.postMessage({kind:'shinyu-theme-preview',theme:draft},location.origin);const ratio=S.contrast(draft.background,draft.text),cardRatio=S.contrast(draft.surface,draft.text),accentRatio=S.contrast(draft.background,draft.accent);const warning=ratio<4.5||cardRatio<4.5||accentRatio<4.5;const el=q('#theme-contrast');el.textContent=warning?'目前部分文字或強調色對比偏低，建議提高對比（一般文字至少 4.5:1）。':'文字及主色對比良好。';el.classList.toggle('low',warning)};
- const sync=()=>{document.querySelectorAll('[data-preset-choice]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.presetChoice===draft.preset)));for(const [k] of colors){q('[data-color="'+k+'"]').value=draft[k];q('[data-hex="'+k+'"]').value=draft[k]}for(const [k] of themeControls)q('#theme-'+k).value=String(draft[k]);send()};
+ const sync=()=>{document.querySelectorAll('[data-preset-choice]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.presetChoice===draft.preset)));for(const [k] of colors){q('[data-color="'+k+'"]').value=draft[k];q('[data-hex="'+k+'"]').value=draft[k]}for(const [k] of themeControls)q('#theme-'+k).value=String(draft[k]);q('#theme-cover option[value=original]').disabled=draft.preset==='c';send()};
  frame.onload=send;
  // The frame may finish loading while its data is still loading; it receives a second update via a short ready message.
  const ready=e=>{if(e.origin===location.origin&&e.source===frame.contentWindow&&e.data?.kind==='shinyu-theme-ready')send()};
@@ -82,11 +85,11 @@ function render(){
  panel.innerHTML=title('影音作品','新增 YouTube 或其他公開影音連結，包含互動儀表板與多媒體案例。',btn('＋ 新增影音','new','primary','data-type="videos"'))+'<div class="list">'+rows('videos')+'</div>';
  }else if(tab==='publish'){
   panel.innerHTML=title('發佈、下載與備份','兩種方式皆使用目前已儲存的草稿與完整網站素材。')+
-  '<div class="publish-grid dual-publish"><div class="card"><h2>GitHub 授權發佈</h2><p>使用專屬權杖提交網站全部更新，不必自行上傳檔案。</p><div class="field"><label for="repo">儲存庫</label><input id="repo" value="shinyu-0924/ShinYu.github.io" readonly></div><div class="field-row"><div class="field"><label for="branch">分支</label><input id="branch" value="'+escape(settings.branch)+'" placeholder="master 或 main"></div><div class="field"><label for="folder">Pages 發佈資料夾</label><select id="folder"><option value="" '+(!settings.folder?'selected':'')+'>根目錄 /</option><option value="docs" '+(settings.folder==='docs'?'selected':'')+'>/docs</option></select></div></div><p class="preview-note">權杖設定：只選取 ShinYu.github.io、Contents 為 Read and write。<br>完整更新會覆蓋同名檔案，保留其他既有檔案及 Git 歷史。</p><p><a href="https://github.com/settings/personal-access-tokens/new?name=ShinYu%20Portfolio&amp;target_name=shinyu-0924&amp;expires_in=90&amp;contents=write" target="_blank" rel="noopener">建立或設定細粒度權杖</a></p><p><a href="https://github.com/shinyu-0924/ShinYu.github.io/settings/pages" target="_blank" rel="noopener">確認 GitHub Pages 分支及資料夾</a></p>'+btn('設定權杖並發佈','publish','primary')+(publishResult?'<div class="notice">'+(publishResult.unchanged?'GitHub 檔案已是相同版本。':'GitHub 已成功提交 '+publishResult.count+' 個變更檔案。')+'<p><a href="'+escape(publishResult.commitUrl)+'" target="_blank" rel="noopener">查看提交紀錄</a> · <a href="'+escape(publishResult.website)+'" target="_blank" rel="noopener">公開作品集</a></p></div>':'')+'</div>'+
-  '<div class="card"><h2>下載完整網站 ZIP</h2><p>不需要 GitHub 權杖。包含目前草稿的文字、圖片、index.html、CSS、JavaScript、作品集資料與完整管理後台。</p>'+btn('下載完整網站 ZIP','download-site','primary')+'<p id="export-progress" class="preview-note" role="status"></p><h3>自行上傳 GitHub</h3><ol class="manual-upload"><li>先下載原網站備份。</li><li>解壓縮 ZIP，將所有檔案及 portfolio-assets 資料夾上傳至 Pages 的指定分支與資料夾。</li><li>覆蓋同名檔案，提交變更，等待 GitHub Pages 更新。</li></ol><p><a href="https://github.com/shinyu-0924/ShinYu.github.io" target="_blank" rel="noopener">開啟 GitHub 儲存庫</a></p></div></div>'+
+  '<div class="publish-grid dual-publish"><div class="card"><h2>GitHub 授權發佈</h2><p>使用專屬權杖提交網站全部更新，不必自行上傳檔案。</p><div class="field"><label for="repo">儲存庫</label><input id="repo" value="shinyu-0924/ShinYu.github.io" readonly></div><div class="field-row"><div class="field"><label for="branch">分支</label><input id="branch" value="'+escape(settings.branch)+'" placeholder="master 或 main"></div><div class="field"><label for="folder">Pages 發佈資料夾</label><select id="folder"><option value="" '+(!settings.folder?'selected':'')+'>根目錄 /</option><option value="docs" '+(settings.folder==='docs'?'selected':'')+'>/docs</option></select></div></div><p class="preview-note">權杖設定：僅選取 ShinYu.github.io，Contents 為 Read and write；Pages 為 Read-only。<br>發佈前會核對實際分支與位置；提交完成後另外比對公開網站。此功能更新 GitHub Pages，不會更新目前的 ChatGPT 網址。</p><p><a href="https://github.com/settings/personal-access-tokens/new?name=ShinYu%20Portfolio&amp;target_name=shinyu-0924&amp;expires_in=90&amp;contents=write&amp;pages=read" target="_blank" rel="noopener">建立或設定細粒度權杖</a></p><p><a href="https://github.com/shinyu-0924/ShinYu.github.io/settings/pages" target="_blank" rel="noopener">確認 GitHub Pages 分支及資料夾</a></p>'+btn('設定權杖並發佈','publish','primary')+publishResultHtml()+'</div>'+
+  '<div class="card"><h2>下載完整網站 ZIP</h2><p>不需要 GitHub 權杖。包含目前草稿的文字、圖片、index.html、CSS、JavaScript、作品集資料與完整管理後台。</p>'+btn('下載完整網站 ZIP','download-site','primary')+'<p id="export-progress" class="preview-note" role="status"></p><h3>自行上傳 GitHub</h3><ol class="manual-upload"><li>先下載原網站備份。</li><li>確認 GitHub Settings → Pages 的 Branch 與 /(root) 或 /docs。</li><li>解壓縮 ZIP（不要直接上傳 ZIP）。進入對應的 Branch 與資料夾，選 Add file → Upload files。</li><li>拖曳解壓縮後的全部檔案及 portfolio-assets 資料夾（包含 .nojekyll），不要上傳外層 ZIP 資料夾。</li><li>按 Commit changes；至 Actions 確認 Pages 建置成功，再開啟公開網站。</li></ol><p><a href="https://github.com/shinyu-0924/ShinYu.github.io" target="_blank" rel="noopener">開啟 GitHub 儲存庫</a> · <a href="GITHUB-PAGES-GUIDE.md" target="_blank" rel="noopener">完整上架教學</a></p></div></div>'+
   '<div class="card dual-backup"><h2>草稿備份與復原</h2><p>JSON 備份用於跨裝置繼續編輯；它不是完整網站。草稿只存在目前瀏覽器。</p>'+btn('下載草稿備份 JSON','export','secondary')+btn('匯入草稿備份','import','secondary')+btn('還原為網站原有資料','reset','danger')+'</div>';
-  q('#branch').oninput=e=>settings.branch=e.target.value;
-  q('#folder').onchange=e=>settings.folder=e.target.value;
+  q('#branch').oninput=e=>{settings.branch=e.target.value;persistSettings()};
+  q('#folder').onchange=e=>{settings.folder=e.target.value;persistSettings()};
 
  }
 }
@@ -160,22 +163,47 @@ async function downloadSite(){
  }catch(err){update('打包失敗：'+err.message);alert('打包失敗：'+err.message)}
  finally{exporting=false;buttons.forEach(b=>{b.disabled=false;b.textContent=b.dataset.originalLabel})}
 }
-function openPublish(){
- if(publishing||exporting)return;
- if(!settings.branch.trim()){alert('請確認 GitHub 分支名稱。');return}
- q('#pub-summary').textContent='儲存庫：'+GH.owner+'/'+GH.repo+'\n分支：'+settings.branch+'　資料夾：/'+settings.folder+'\n模式：完整網站更新（同名檔案覆蓋、保留其他檔案及 Git 歷史）。';
- q('#token').value='';q('#confirm-publish').checked=false;q('#publish-progress').textContent='';pub.showModal();
+function publishResultHtml(){
+ if(!publishResult)return '';
+ const p=publishResult,v=p.verification||{state:'unknown',detail:'尚未核對公開網站。'};
+ return '<div class="notice"><strong>'+escape(v.state==='live'?'公開網站已驗證更新':v.state==='pending'?'已提交・公開網站尚未同步':'已提交・公開狀態未確認')+'</strong><p>'+escape(p.unchanged?'GitHub 檔案已是相同版本。':'已確認 '+p.count+' 個檔案變更提交。')+'</p><p>'+escape(v.detail)+'</p><p>發佈位置：'+escape(p.branch||'')+' /'+escape(p.folder||'')+'</p><p><a href="'+escape(p.commitUrl)+'" target="_blank" rel="noopener">查看提交紀錄</a> · <a href="https://github.com/shinyu-0924/ShinYu.github.io/actions" target="_blank" rel="noopener">查看 Pages 建置</a> · <a href="'+escape(p.website)+'" target="_blank" rel="noopener">GitHub 公開作品集</a></p>'+btn('重新檢查公開網站','verify-live','secondary')+'</div>';
 }
-q('#publish-form').onsubmit=async e=>{
- e.preventDefault();if(publishing||exporting||!q('#confirm-publish').checked||!q('#token').value.trim())return;
- publishing=true;const token=q('#token').value,submit=q('#publish-confirm');submit.disabled=true;submit.textContent='發佈中…';q('#publish-progress').classList.remove('error');
- try{await save();publishResult=await GH.publish({data:S.clone(data),branch:settings.branch,folder:settings.folder,token,onProgress:msg=>q('#publish-progress').textContent=msg});pub.close();render()}
- catch(err){q('#publish-progress').textContent=err.message+'。也可以改為下載 ZIP 自行上傳。';q('#publish-progress').classList.add('error')}
- finally{q('#token').value='';submit.disabled=false;submit.textContent='確認並發佈';publishing=false}
+function updatePublishSummary(){
+ q('#pub-summary').textContent='儲存庫：'+GH.owner+'/'+GH.repo+'\n分支：'+settings.branch+'　資料夾：/'+settings.folder+'\n模式：完整網站更新（同名檔案覆蓋、保留其他檔案與歷史）。';
+}
+function openPublish(){
+ if(publishing||exporting||checking)return;
+ checkedSource=null;updatePublishSummary();
+ q('#token').value='';q('#confirm-publish').checked=false;q('#publish-progress').textContent='';
+ q('#check-status').textContent='先檢查實際發佈來源，再確認提交。檢查不會寫入 GitHub。';
+ q('#publish-confirm').disabled=true;pub.showModal();
+}
+q('#token').addEventListener('input',()=>{checkedSource=null;q('#confirm-publish').checked=false;q('#publish-confirm').disabled=true;q('#check-status').textContent='權杖已更改，請重新檢查。'});
+q('#confirm-publish').addEventListener('change',()=>q('#publish-confirm').disabled=!checkedSource||!q('#confirm-publish').checked||checking||publishing);
+q('#check-pages').onclick=async()=>{
+ if(checking||publishing)return;
+ const token=q('#token').value.trim();if(!token){q('#check-status').textContent='請先輸入 GitHub 權杖。';return}
+ checking=true;checkedSource=null;q('#check-pages').disabled=true;q('#publish-confirm').disabled=true;q('#token').readOnly=true;q('#confirm-publish').checked=false;
+ const msg=q('#check-status');msg.textContent='正在檢查…';
+ try{
+  const info=await GH.inspect({token,onProgress:x=>msg.textContent=x});
+  settings={branch:info.branch,folder:info.folder};persistSettings();checkedSource=info;updatePublishSummary();
+  const latest=info.buildStatus?' 最近建置：'+info.buildStatus+'。':'';
+  msg.textContent='已驗證儲存庫與 Pages 讀取權限，並套用實際發佈來源：'+info.branch+' /'+info.folder+'。'+latest+(info.buildError?' 建置訊息：'+info.buildError:'')+' 寫入權限須在實際提交時確認。';
+  if(q('#branch'))q('#branch').value=info.branch;if(q('#folder'))q('#folder').value=info.folder;
+ }catch(err){msg.textContent=err.message+'。尚未寫入 GitHub。'}
+ finally{checking=false;q('#check-pages').disabled=false;q('#token').readOnly=false;q('#publish-confirm').disabled=!checkedSource||!q('#confirm-publish').checked}
 };
-pub.addEventListener('cancel',e=>{if(publishing)e.preventDefault();else q('#token').value=''});
+q('#publish-form').onsubmit=async e=>{
+ e.preventDefault();if(publishing||exporting||checking||!checkedSource||!q('#confirm-publish').checked||!q('#token').value.trim())return;
+ publishing=true;const token=q('#token').value,submit=q('#publish-confirm');submit.disabled=true;submit.textContent='發佈中…';q('#token').readOnly=true;q('#check-pages').disabled=true;q('#publish-progress').classList.remove('error');
+ try{await save();publishResult=await GH.publish({data:S.clone(data),branch:settings.branch,folder:settings.folder,token,onProgress:msg=>q('#publish-progress').textContent=msg});persistResult();pub.close();switchTab('publish')}
+ catch(err){q('#publish-progress').textContent=err.message+'。可改為下載 ZIP 自行上傳。';q('#publish-progress').classList.add('error')}
+ finally{checkedSource=null;q('#token').value='';q('#token').readOnly=false;submit.disabled=true;submit.textContent='確認並發佈';q('#check-pages').disabled=false;q('#confirm-publish').checked=false;publishing=false}
+};
+pub.addEventListener('cancel',e=>{if(publishing||checking)e.preventDefault();else q('#token').value=''});
 edit.addEventListener('cancel',()=>{editing=null});
-document.addEventListener('click',async e=>{const tabBtn=e.target.closest('[data-tab]');if(tabBtn){switchTab(tabBtn.dataset.tab);return}const close=e.target.closest('[data-close]');if(close){edit.close();editing=null;return}if(e.target.closest('[data-pub-close]')){if(!publishing){q('#token').value='';pub.close()}return}const b=e.target.closest('[data-action]');if(!b)return;const a=b.dataset.action,t=b.dataset.type,i=Number(b.dataset.index);
+document.addEventListener('click',async e=>{const tabBtn=e.target.closest('[data-tab]');if(tabBtn){switchTab(tabBtn.dataset.tab);return}const close=e.target.closest('[data-close]');if(close){edit.close();editing=null;return}if(e.target.closest('[data-pub-close]')){if(!publishing&&!checking){q('#token').value='';pub.close()}return}const b=e.target.closest('[data-action]');if(!b)return;const a=b.dataset.action,t=b.dataset.type,i=Number(b.dataset.index);
  if(a==='new')openEditor(t);
  if(a==='edit')openEditor(t,i);
  if(a==='goto')switchTab(b.dataset.section);
@@ -188,6 +216,7 @@ document.addEventListener('click',async e=>{const tabBtn=e.target.closest('[data
  if(a==='reset'&&confirm('將本機草稿還原為目前網站版本？未發佈的修改會被清除。請先下載備份。')){data=S.validate(S.clone(await S.baseline()));await save();render()}
  if(a==='download-site')await downloadSite();
  if(a==='publish')openPublish();
+ if(a==='verify-live'&&publishResult){b.disabled=true;b.textContent='檢查中…';try{publishResult.verification=await GH.verifyPublished(publishResult);persistResult();render()}catch(err){b.disabled=false;b.textContent='重新檢查公開網站';alert(err.message)}}
 });
 const initialTab=new URLSearchParams(location.search).get('tab');if(['overview','works','projects','profile','resume','videos','contact','theme','publish'].includes(initialTab))switchTab(initialTab);else render();
 })();

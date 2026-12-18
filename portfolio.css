@@ -259,3 +259,16 @@ body.gallery-is-open{overflow:hidden}
 @media(max-width:760px){.studio-public[data-preset="b"] .about-layout,.studio-public .contact-page{grid-template-columns:1fr}.studio-public[data-cover="theme"] .original-cover{flex-direction:column;justify-content:center;align-items:center}.studio-public[data-cover="theme"] .cover-container,.studio-public[data-cover="theme"] .theme-cover-visual{width:100%;max-width:560px}.studio-public[data-cover="theme"] .theme-cover-visual{flex:none}.studio-public[data-spacing="airy"] .section{padding-top:35px;padding-bottom:46px}.studio-public[data-spacing="airy"] .work-grid{gap:18px}.studio-public .work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:380px){.studio-public .work-grid{grid-template-columns:1fr}}
 @media(min-width:761px) and (max-width:1000px){.studio-public .work-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.studio-public[data-work-cols="2"] .work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* The original artwork doubles as a luminance mask for the recolored cover.
+   Unlike a color filter, this keeps the actual light and dark theme colors exact. */
+.studio-public[data-cover="brush"] .original-cover{position:relative;isolation:isolate;overflow:hidden;background:var(--bg);color:var(--ink)}
+.studio-public[data-cover="brush"] .original-cover::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(130deg,var(--blue) 4%,var(--accent) 61%,var(--blue) 100%);mask-image:url("portfolio-assets/original-cover.webp");mask-mode:luminance;mask-size:cover;mask-repeat:no-repeat;mask-position:top right;opacity:.94}
+.studio-public[data-cover="brush"] .cover-container{position:relative;background:none}
+.studio-public[data-cover="brush"] .cover-container h1{color:var(--ink);font-family:var(--display)}
+.studio-public[data-cover="brush"] .cover-container p{color:var(--ink)}
+.studio-public[data-cover="brush"] .cover-container p span{color:var(--accent);border-color:var(--accent)}
+.studio-public[data-cover="brush"] .cover-nav a{color:var(--ink)}
+.studio-public[data-cover="brush"] .cover-nav a:hover,.studio-public[data-cover="brush"] .cover-nav a:focus-visible,.studio-public[data-cover="brush"] .cover-nav a[aria-current]{color:var(--accent)}
+.studio-public[data-cover="brush"] .cover-nav a::after{background:var(--accent)}
+@media(max-width:767px){.studio-public[data-cover="brush"] .original-cover::before{mask-position:65% top;opacity:.72}.studio-public[data-cover="brush"] .cover-container{background:linear-gradient(90deg,var(--bg) 10%,color-mix(in srgb,var(--bg) 85%,transparent) 55%,transparent 100%);padding-block:28px}}

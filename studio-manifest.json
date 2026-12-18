@@ -2,6 +2,7 @@
   "version": 5,
   "files": [
     ".nojekyll",
+    "GITHUB-PAGES-GUIDE.md",
     "admin.css",
     "admin.html",
     "admin.js",
