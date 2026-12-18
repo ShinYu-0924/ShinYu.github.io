@@ -1,10 +1,11 @@
 {
-  "version": 4,
+  "version": 5,
   "files": [
     ".nojekyll",
     "admin.css",
     "admin.html",
     "admin.js",
+    "github-publish.js",
     "index.html",
     "portfolio-assets/bathroom-thumb.webp",
     "portfolio-assets/bathroom.webp",
@@ -30,6 +31,8 @@
     "portfolio-assets/tiger-one.webp",
     "portfolio-assets/tiger-two-thumb.webp",
     "portfolio-assets/tiger-two.webp",
+    "portfolio-assets/uploads/5989e62b-9289-4de5-a671-a212f24d30aa-809229a8-97e9-40bd-a48f-55580d64d923.webp",
+    "portfolio-assets/uploads/9442d0cf-a508-4de1-bf3d-7886a84da116-76412a3e-f176-4185-ab60-1ca1c0ba6e03.webp",
     "portfolio-data.json",
     "portfolio-store.js",
     "portfolio.css",

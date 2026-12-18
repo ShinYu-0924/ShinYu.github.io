@@ -18,3 +18,11 @@ dialog{border:1px solid #d2dfe1;border-radius:13px;width:min(690px,calc(100vw - 
 .metric-admin-controls .work-controls{padding:8px 0 0;border:0;flex-wrap:wrap}
 .color-code{font-size:14px;font-weight:650;color:#101D22}
 @media(max-width:850px){.metric-admin-list{grid-template-columns:1fr}}
+.manual-upload{padding-left:21px;margin:12px 0 20px;color:#354a54}
+.manual-upload li{padding:5px 0}
+#export-progress:empty{display:none}
+.dual-publish{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.dual-backup{margin-top:20px}
+.dual-backup .btn{margin:12px 8px 0 0}
+@media(max-width:1000px){.dual-publish{grid-template-columns:1fr}}
+@media(max-width:600px){.top-actions{flex-wrap:wrap;justify-content:flex-end}.topbar{height:auto;min-height:69px}.top-actions .btn{white-space:normal;padding:7px 9px;font-size:13px}}

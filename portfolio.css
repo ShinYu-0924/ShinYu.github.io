@@ -156,3 +156,23 @@ body.gallery-is-open{overflow:hidden}
 @media(max-width:1050px){.result-metric{padding:17px 16px}.results-grid{gap:10px}.studio-public .section-head p{max-width:50%}.case-grid{gap:35px 38px}}
 @media(max-width:760px){.studio-public .mainnav{height:auto;padding:14px 20px;gap:10px}.studio-public .mainnav nav{gap:12px;overflow-x:auto;justify-content:flex-start}.studio-public .section-head p{text-align:left;max-width:100%}.studio-public .about-layout{grid-template-columns:1fr;gap:27px;align-items:start}.portrait-frame{max-width:500px;padding:14px}.profile-headline{margin-bottom:20px}.profile-intro{margin-bottom:25px}.results-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:30px}.case-grid{grid-template-columns:1fr;gap:28px}.case-entry h3{font-size:20px}.case-entry p{font-size:16px}.studio-public .section{padding:30px 20px 48px}.result-metric{min-height:145px}.result-number{font-size:clamp(29px,6vw,45px)}}
 @media(max-width:380px){.results-grid{grid-template-columns:1fr}.result-metric{min-height:126px}.studio-public .mainnav nav{gap:11px}}
+
+/* Resume: original left-to-right timeline composition, with an independent skills rail. */
+.studio-public .resume-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.75fr) minmax(0,1.12fr);gap:clamp(27px,3vw,48px);align-items:start}
+.studio-public .resume-grid>section,.studio-public .resume-grid>aside{min-width:0}
+.studio-public .resume-grid h3{font-size:clamp(21px,1.9vw,27px);line-height:1.25;letter-spacing:-.025em;margin:0 0 27px}
+.studio-public .resume-grid h3>span{font-size:14px;font-weight:650;display:block;color:var(--accent);margin-top:7px;letter-spacing:0}
+.studio-public .resume-track{border-left:1px solid var(--blue);margin-left:8px;padding-left:24px}
+.studio-public .resume-track .resume-entry{border:0;padding:0 0 29px;margin:0;position:relative}
+.studio-public .resume-track .resume-entry:last-child{padding-bottom:3px}
+.studio-public .resume-track .resume-entry::before{content:"";position:absolute;top:5px;left:-33px;width:16px;height:16px;border:0;border-radius:50%;background:var(--accent)}
+.studio-public .resume-entry h4{font-size:clamp(18px,1.55vw,22px);font-weight:800;line-height:1.45;color:var(--accent);margin:0 0 11px;overflow-wrap:anywhere}
+.studio-public .resume-entry .resume-date{display:inline-block;font-size:14px;font-weight:700;line-height:1.5;padding:6px 11px;color:var(--bg);background:var(--blue);margin:0 0 12px;border-radius:3px;font-variant-numeric:tabular-nums}
+.studio-public .resume-entry p.resume-org{font-size:17px;font-weight:750;color:var(--ink);margin:0 0 7px;line-height:1.6}
+.studio-public .resume-entry p.resume-description{font-size:16px;line-height:1.8;margin:0;color:var(--ink);overflow-wrap:anywhere}
+.studio-public .resume-skills .resume-tags{gap:9px 8px;margin:0 0 35px}
+.studio-public .resume-tags span{font-size:14px;padding:7px 13px;font-weight:750}
+.studio-public .resume-certificates{list-style:none;padding:0;margin:0;font-size:16px;line-height:1.8;overflow-wrap:anywhere}
+.studio-public .resume-certificates li+li{margin-top:17px}
+@media(max-width:1150px){.studio-public .resume-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);gap:40px}.studio-public .resume-skills{grid-column:1/-1}.studio-public .resume-skills .resume-tags{margin-bottom:26px}}
+@media(max-width:680px){.studio-public .resume-grid{grid-template-columns:minmax(0,1fr);gap:38px}.studio-public .resume-grid h3{margin-bottom:21px}.studio-public .resume-skills{grid-column:auto}.studio-public .resume-entry h4{font-size:20px}}

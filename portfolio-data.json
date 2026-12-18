@@ -37,32 +37,36 @@
   },
   "metrics": [
     {
+      "value": "48",
+      "unit": "所大專校院",
+      "label": "󠀠輔導範圍",
+      "note": "涵蓋臺北市、新北市、基隆市及金門縣",
+      "color": "mint",
+      "id": "396de231-c370-495d-9541-78cfc0178e2f"
+    },
+    {
       "value": "6,404",
       "unit": "人次",
-      "label": "教師專業成長活動參與",
-      "note": "111–115 年度・66 場主辦活動",
-      "color": "mint"
+      "label": "教師專業成長活動",
+      "note": "111-115年度累計辦理66場教師專業成長活動，達6,404參與人次。",
+      "color": "blue",
+      "id": "6c4aeaa3-81ae-4c1e-983a-48733bc902e5"
     },
     {
       "value": "93",
       "unit": "組",
       "label": "跨校教師社群獲補助",
-      "note": "113 組申請・471 萬元補助經費",
-      "color": "blue"
-    },
-    {
-      "value": "48",
-      "unit": "所",
-      "label": "大專校院服務範圍",
-      "note": "臺北市、新北市、基隆市、金門縣",
-      "color": "mint"
+      "note": "受理113組申請、核定補助93組，補助經費達471萬元",
+      "color": "blue",
+      "id": "b8d66432-7c5d-48f8-aad6-728fdac97fc8"
     },
     {
       "value": "86",
       "unit": "人次",
-      "label": "教師個別諮詢",
-      "note": "依研究階段及專長媒合導師",
-      "color": "blue"
+      "label": "教師個別諮詢服務",
+      "note": "針對教師個別研究需求，則依其專長及研究發展階段媒合適切的諮詢導師",
+      "color": "mint",
+      "id": "28404afc-9b30-4807-88c9-ec6b690778b1"
     }
   ],
   "experience": [
@@ -164,8 +168,18 @@
   ],
   "works": [
     {
+      "id": "9442d0cf-a508-4de1-bf3d-7886a84da116",
+      "title": "113年聖誕節賀卡",
+      "category": "平面設計",
+      "description": "",
+      "link": "",
+      "featured": false,
+      "image": "portfolio-assets/uploads/9442d0cf-a508-4de1-bf3d-7886a84da116-76412a3e-f176-4185-ab60-1ca1c0ba6e03.webp",
+      "thumbnail": "portfolio-assets/uploads/9442d0cf-a508-4de1-bf3d-7886a84da116-76412a3e-f176-4185-ab60-1ca1c0ba6e03.webp"
+    },
+    {
       "id": "5989e62b-9289-4de5-a671-a212f24d30aa",
-      "title": "113年度教師節賀卡",
+      "title": "113年教師節賀卡",
       "category": "平面設計",
       "description": "",
       "link": "",
