@@ -2,21 +2,14 @@
   "schema": 2,
   "profile": {
     "name": "杜欣育",
-    "english": "SHIN YU",
-    "headline": "用數據與設計，讓行政更有效率。",
-    "tagline": "高等教育行政・專案管理・視覺設計",
+    "english": "SHIN YU DU",
+    "headline": "以數位優化流程，以設計提升溝通。",
+    "tagline": "教育行政・專案管理・視覺設計",
     "intro": "我是杜欣育，畢業於淡江大學教育科技所，現任國立臺北教育大學教育部教學實踐研究計畫北部區域基地專責執行窗口。結合專案管理、研究分析、視覺設計及數位工具應用，將教育現場需求轉化為可執行、可持續的行政支持服務。",
     "email": "dushinyu@gmail.com",
     "photo": "portfolio-assets/portrait.webp",
     "portraitData": "",
     "skills": [
-      "專案管理",
-      "行政協調",
-      "活動籌辦",
-      "經費核銷",
-      "評鑑支援",
-      "研究方法",
-      "統計分析",
       "Photoshop",
       "Illustrator",
       "Canva",
@@ -24,19 +17,20 @@
       "Excel / SPSS"
     ],
     "certificates": [
-      "Adobe Certified Associate（Photoshop，108.06.28）",
-      "NCDA 相關專業證照（正式名稱待確認）"
+      "Adobe Certified Associate（Photoshop，108.06.28取得）",
+      "國際生涯發展諮詢師（Career Development Advisor， CDA，2023.09.21取得)"
     ],
     "coverName": "Shin Yu",
-    "coverSubtitle": "I'm a passionate project manager from Keelung",
+    "coverSubtitle": "I connect project management, visual design, and digital innovation.",
     "coverEmphasis": "project manager",
-    "affiliation": "國立臺北教育大學｜研究發展處綜合企劃組",
+    "affiliation": "",
     "coreSkills": [
       "專案管理",
       "跨校協調",
       "數位行政",
       "視覺設計"
-    ]
+    ],
+    "aboutLayout": "right-stack"
   },
   "metrics": [
     {
@@ -73,8 +67,9 @@
     {
       "period": "111.03.01 至今",
       "organization": "國立臺北教育大學",
-      "role": "研究發展處綜合企劃組｜計畫專任人員",
-      "description": "擔任教育部教學實踐研究計畫北部區域基地專責執行窗口\n撰擬年度計畫書、彙整成果報告與控管執行進度\n規劃教師專業成長活動、辦理跨校合作與個別諮詢媒合\n管理跨校教師社群徵件、外部審查及經費核銷\n協辦全國性學門成果交流會，協調人力與行政支援\n維護網站、製作宣傳文宣並支援校級及處級評鑑"
+      "role": "教育部計畫專任人員",
+      "description": "撰擬年度計畫書、彙整成果報告與控管執行進度\n規劃教師專業成長活動、辦理跨校合作與個別諮詢媒合\n管理跨校教師社群徵件、外部審查及經費核銷\n協辦全國性學門成果交流會，協調人力與行政支援\n跨單位支援設計文宣並支援校級評鑑",
+      "id": "9911b59d-06b9-47dc-8c3b-0be09def4781"
     },
     {
       "period": "109.07.07–110.08.31",
@@ -94,7 +89,8 @@
       "period": "108.06 畢業",
       "organization": "淡江大學 教育科技所",
       "role": "碩士",
-      "description": "教學設計、研究方法、統計分析及多媒體設計。"
+      "description": "",
+      "id": "83a0a841-c6ab-447a-93f8-8be8420c3504"
     },
     {
       "period": "107.06 畢業",
@@ -166,6 +162,276 @@
     }
   ],
   "works": [
+    {
+      "id": "841d7e89-f8c9-448c-9f6c-53be47561f94",
+      "title": "115_中秋節02(壓縮)",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/841d7e89-f8c9-448c-9f6c-53be47561f94.webp",
+      "thumbnail": "portfolio-assets/uploads/841d7e89-f8c9-448c-9f6c-53be47561f94.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "f6fb26eb-0824-45fc-a12d-7c224886372b",
+      "title": "115_教師節05(壓縮)",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/f6fb26eb-0824-45fc-a12d-7c224886372b.webp",
+      "thumbnail": "portfolio-assets/uploads/f6fb26eb-0824-45fc-a12d-7c224886372b.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "31237410-6caf-451e-978b-d12f4e035a30",
+      "title": "115_父親節04(壓縮)",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/31237410-6caf-451e-978b-d12f4e035a30.webp",
+      "thumbnail": "portfolio-assets/uploads/31237410-6caf-451e-978b-d12f4e035a30.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "d56c918b-79e7-4841-9d70-daf9506c3489",
+      "title": "115_母親節02(七彩繽紛)_壓縮檔",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/d56c918b-79e7-4841-9d70-daf9506c3489.webp",
+      "thumbnail": "portfolio-assets/uploads/d56c918b-79e7-4841-9d70-daf9506c3489.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "75876b22-d98c-4a4f-8b25-530213b945ba",
+      "title": "115_端午節01(壓縮)",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/75876b22-d98c-4a4f-8b25-530213b945ba.webp",
+      "thumbnail": "portfolio-assets/uploads/75876b22-d98c-4a4f-8b25-530213b945ba.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "37083e10-d9c9-4c0c-8b99-f649f3ec0559",
+      "title": "115_端午節02(壓縮)",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/37083e10-d9c9-4c0c-8b99-f649f3ec0559.webp",
+      "thumbnail": "portfolio-assets/uploads/37083e10-d9c9-4c0c-8b99-f649f3ec0559.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "3b39bfba-0bf4-4d8c-bfc0-8e10e4c294ff",
+      "title": "114_中秋節01(壓縮版)",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/3b39bfba-0bf4-4d8c-bfc0-8e10e4c294ff.webp",
+      "thumbnail": "portfolio-assets/uploads/3b39bfba-0bf4-4d8c-bfc0-8e10e4c294ff.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "f0132681-03ec-463e-80aa-ce203e23fd18",
+      "title": "114_中秋節02(壓縮版)",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/f0132681-03ec-463e-80aa-ce203e23fd18.webp",
+      "thumbnail": "portfolio-assets/uploads/f0132681-03ec-463e-80aa-ce203e23fd18.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "d509c6a4-9997-4128-b398-6d7130049e07",
+      "title": "114_父親節01(壓縮版)",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/d509c6a4-9997-4128-b398-6d7130049e07.webp",
+      "thumbnail": "portfolio-assets/uploads/d509c6a4-9997-4128-b398-6d7130049e07.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "9e43e558-2fde-4fc0-a727-0b81cb36a0ac",
+      "title": "114_父親節02(壓縮版)",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/9e43e558-2fde-4fc0-a727-0b81cb36a0ac.webp",
+      "thumbnail": "portfolio-assets/uploads/9e43e558-2fde-4fc0-a727-0b81cb36a0ac.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "ab482217-cfd4-4fed-b8a4-350a0c303a91",
+      "title": "114_母親節02(定稿",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/ab482217-cfd4-4fed-b8a4-350a0c303a91.webp",
+      "thumbnail": "portfolio-assets/uploads/ab482217-cfd4-4fed-b8a4-350a0c303a91.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "d17ca1e6-726a-422f-b485-bbfb22d17f8c",
+      "title": "114_國曆新年01",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/d17ca1e6-726a-422f-b485-bbfb22d17f8c.webp",
+      "thumbnail": "portfolio-assets/uploads/d17ca1e6-726a-422f-b485-bbfb22d17f8c.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "72f239af-e6fe-4adc-8d06-c18646912fe1",
+      "title": "114_國曆新年05(簽名檔藍紫色)加框-壓縮",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/72f239af-e6fe-4adc-8d06-c18646912fe1.webp",
+      "thumbnail": "portfolio-assets/uploads/72f239af-e6fe-4adc-8d06-c18646912fe1.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "fe65b8fa-9eb3-46b7-a41f-284b345c8d0b",
+      "title": "114_教師節-04(感恩教師節加粗同色_壓縮版)",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/fe65b8fa-9eb3-46b7-a41f-284b345c8d0b.webp",
+      "thumbnail": "portfolio-assets/uploads/fe65b8fa-9eb3-46b7-a41f-284b345c8d0b.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "7ec50180-9dfc-492c-910f-79d2424a8754",
+      "title": "114_農曆新年04(壓縮)",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/7ec50180-9dfc-492c-910f-79d2424a8754.webp",
+      "thumbnail": "portfolio-assets/uploads/7ec50180-9dfc-492c-910f-79d2424a8754.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "ecfe4603-6cd1-49fa-8269-cd011f94108a",
+      "title": "114_農曆新年07(壓縮)",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/ecfe4603-6cd1-49fa-8269-cd011f94108a.webp",
+      "thumbnail": "portfolio-assets/uploads/ecfe4603-6cd1-49fa-8269-cd011f94108a.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "a674a79f-fa90-4d58-bf34-603c9cf52e2c",
+      "title": "114_端午節01(定稿",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/a674a79f-fa90-4d58-bf34-603c9cf52e2c.webp",
+      "thumbnail": "portfolio-assets/uploads/a674a79f-fa90-4d58-bf34-603c9cf52e2c.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "b2774a56-6b2d-4b8b-b6f2-78e5d666cf13",
+      "title": "113_中秋節-02(定稿",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/b2774a56-6b2d-4b8b-b6f2-78e5d666cf13.webp",
+      "thumbnail": "portfolio-assets/uploads/b2774a56-6b2d-4b8b-b6f2-78e5d666cf13.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "67da09d8-9391-49ca-b8e9-aca3356d9157",
+      "title": "113_國曆新年-01(定稿",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/67da09d8-9391-49ca-b8e9-aca3356d9157.webp",
+      "thumbnail": "portfolio-assets/uploads/67da09d8-9391-49ca-b8e9-aca3356d9157.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "26c6d7d6-886e-4afe-9d92-4af4d96c5e3f",
+      "title": "113_國曆新年-02",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/26c6d7d6-886e-4afe-9d92-4af4d96c5e3f.webp",
+      "thumbnail": "portfolio-assets/uploads/26c6d7d6-886e-4afe-9d92-4af4d96c5e3f.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "0edc111e-5721-436f-acb7-d72d22fe7708",
+      "title": "113_教師節-03(定稿",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/0edc111e-5721-436f-acb7-d72d22fe7708.webp",
+      "thumbnail": "portfolio-assets/uploads/0edc111e-5721-436f-acb7-d72d22fe7708.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "199473cc-e2de-4427-8c48-7409f19fa86b",
+      "title": "113_聖誕節-01",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/199473cc-e2de-4427-8c48-7409f19fa86b.webp",
+      "thumbnail": "portfolio-assets/uploads/199473cc-e2de-4427-8c48-7409f19fa86b.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "cf2b6ad5-cf86-4aa1-9815-107d954a7279",
+      "title": "113_聖誕節-02(定稿",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/cf2b6ad5-cf86-4aa1-9815-107d954a7279.webp",
+      "thumbnail": "portfolio-assets/uploads/cf2b6ad5-cf86-4aa1-9815-107d954a7279.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "8c7c7af9-5c77-46d1-9190-4937fefc61d2",
+      "title": "113_農曆新年-01",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/8c7c7af9-5c77-46d1-9190-4937fefc61d2.webp",
+      "thumbnail": "portfolio-assets/uploads/8c7c7af9-5c77-46d1-9190-4937fefc61d2.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "618081ea-f085-4ae8-9408-dc4aed89c4c9",
+      "title": "113_農曆新年-02",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/618081ea-f085-4ae8-9408-dc4aed89c4c9.webp",
+      "thumbnail": "portfolio-assets/uploads/618081ea-f085-4ae8-9408-dc4aed89c4c9.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "9895b3a0-2427-4486-b571-5fba35346224",
+      "title": "113_農曆新年-03",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/9895b3a0-2427-4486-b571-5fba35346224.webp",
+      "thumbnail": "portfolio-assets/uploads/9895b3a0-2427-4486-b571-5fba35346224.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "224fbcf4-01e2-4687-a63f-4ba2e25a3651",
+      "title": "113_農曆新年-04(定稿",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/224fbcf4-01e2-4687-a63f-4ba2e25a3651.webp",
+      "thumbnail": "portfolio-assets/uploads/224fbcf4-01e2-4687-a63f-4ba2e25a3651.webp",
+      "link": "",
+      "featured": false
+    },
     {
       "id": "butterfly",
       "title": "蝴蝶效應",
@@ -311,29 +577,39 @@
     "title": "執行成果",
     "subtitle": "111-115年度教育部教學實踐研究計畫北區基地計畫",
     "caseTitle": "專案執行案例",
-    "note": "量化數據為北部區域基地整體執行成果。"
+    "note": ""
   },
   "theme": {
-    "preset": "h",
     "background": "#101D22",
-    "text": "#F5FAF9",
+    "ink": "#F0F7F5",
+    "muted": "#C0D6D3",
     "accent": "#A6DFCB",
-    "secondary": "#A4CCE7",
-    "surface": "#101D22",
+    "second": "#A4CCE7",
+    "card": "#17272C",
+    "coverBg": "#101D22",
+    "coverBrush": "#A6DFCB",
+    "coverInk": "#FFFFFF",
     "radius": 14,
     "columns": 4,
-    "cases": "lines",
+    "cases": "editorial",
+    "coverMode": "original",
+    "preset": "h",
+    "text": "#F5FAF9",
+    "secondary": "#A4CCE7",
+    "surface": "#101D22",
     "cover": "original",
-    "spacing": "balanced"
+    "spacing": "balanced",
+    "coverImageData": ""
   },
   "contact": {
     "title": "保持聯繫",
     "intro": "歡迎交流高等教育行政、專案管理與數位設計。",
-    "emailLabel": "電子郵件聯繫",
-    "showEmail": true,
-    "displayEmail": false,
+    "email": "dushinyu@gmail.com",
     "phone": "",
     "location": "",
-    "links": []
+    "showEmail": false,
+    "links": [],
+    "emailLabel": "電子郵件聯繫",
+    "displayEmail": false
   }
 }
