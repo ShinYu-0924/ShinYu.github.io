@@ -163,9 +163,29 @@
   ],
   "works": [
     {
+      "id": "e9abff7a-fb4e-4eaf-9d55-58feb399c2bf",
+      "title": "北區基地計畫夥伴合作與教師專業支持架構圖",
+      "category": "組織架構圖",
+      "description": "",
+      "link": "",
+      "featured": false,
+      "image": "portfolio-assets/uploads/e9abff7a-fb4e-4eaf-9d55-58feb399c2bf-4d183093-4803-4506-ad65-1aee53634d7d.webp",
+      "thumbnail": "portfolio-assets/uploads/e9abff7a-fb4e-4eaf-9d55-58feb399c2bf-4d183093-4803-4506-ad65-1aee53634d7d.webp"
+    },
+    {
+      "id": "ebdf221e-fc8a-4987-b1f8-2ac06fe091e4",
+      "title": "2026 中秋節賀卡・一",
+      "category": "節慶設計",
+      "description": "",
+      "link": "",
+      "featured": false,
+      "image": "portfolio-assets/uploads/ebdf221e-fc8a-4987-b1f8-2ac06fe091e4-0004ecd7-84bd-4d3e-b2f7-914e15caf192.webp",
+      "thumbnail": "portfolio-assets/uploads/ebdf221e-fc8a-4987-b1f8-2ac06fe091e4-0004ecd7-84bd-4d3e-b2f7-914e15caf192.webp"
+    },
+    {
       "id": "841d7e89-f8c9-448c-9f6c-53be47561f94",
-      "title": "115_中秋節",
-      "category": "平面設計",
+      "title": "2026 中秋節賀卡・二",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/841d7e89-f8c9-448c-9f6c-53be47561f94.webp",
       "thumbnail": "portfolio-assets/uploads/841d7e89-f8c9-448c-9f6c-53be47561f94.webp",
@@ -175,7 +195,7 @@
     {
       "id": "f6fb26eb-0824-45fc-a12d-7c224886372b",
       "title": "115_教師節",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/f6fb26eb-0824-45fc-a12d-7c224886372b.webp",
       "thumbnail": "portfolio-assets/uploads/f6fb26eb-0824-45fc-a12d-7c224886372b.webp",
@@ -185,7 +205,7 @@
     {
       "id": "31237410-6caf-451e-978b-d12f4e035a30",
       "title": "115_父親節",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/31237410-6caf-451e-978b-d12f4e035a30.webp",
       "thumbnail": "portfolio-assets/uploads/31237410-6caf-451e-978b-d12f4e035a30.webp",
@@ -195,7 +215,7 @@
     {
       "id": "d56c918b-79e7-4841-9d70-daf9506c3489",
       "title": "115_母親節",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/d56c918b-79e7-4841-9d70-daf9506c3489.webp",
       "thumbnail": "portfolio-assets/uploads/d56c918b-79e7-4841-9d70-daf9506c3489.webp",
@@ -205,7 +225,7 @@
     {
       "id": "75876b22-d98c-4a4f-8b25-530213b945ba",
       "title": "115_端午節",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/75876b22-d98c-4a4f-8b25-530213b945ba.webp",
       "thumbnail": "portfolio-assets/uploads/75876b22-d98c-4a4f-8b25-530213b945ba.webp",
@@ -215,7 +235,7 @@
     {
       "id": "37083e10-d9c9-4c0c-8b99-f649f3ec0559",
       "title": "115_端午節",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/37083e10-d9c9-4c0c-8b99-f649f3ec0559.webp",
       "thumbnail": "portfolio-assets/uploads/37083e10-d9c9-4c0c-8b99-f649f3ec0559.webp",
@@ -225,7 +245,7 @@
     {
       "id": "7ec50180-9dfc-492c-910f-79d2424a8754",
       "title": "114_農曆新年",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/7ec50180-9dfc-492c-910f-79d2424a8754.webp",
       "thumbnail": "portfolio-assets/uploads/7ec50180-9dfc-492c-910f-79d2424a8754.webp",
@@ -235,7 +255,7 @@
     {
       "id": "ecfe4603-6cd1-49fa-8269-cd011f94108a",
       "title": "114_農曆新年",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/ecfe4603-6cd1-49fa-8269-cd011f94108a.webp",
       "thumbnail": "portfolio-assets/uploads/ecfe4603-6cd1-49fa-8269-cd011f94108a.webp",
@@ -245,7 +265,7 @@
     {
       "id": "d17ca1e6-726a-422f-b485-bbfb22d17f8c",
       "title": "114_國曆新年",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/d17ca1e6-726a-422f-b485-bbfb22d17f8c.webp",
       "thumbnail": "portfolio-assets/uploads/d17ca1e6-726a-422f-b485-bbfb22d17f8c.webp",
@@ -255,7 +275,7 @@
     {
       "id": "72f239af-e6fe-4adc-8d06-c18646912fe1",
       "title": "114_國曆新年",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/72f239af-e6fe-4adc-8d06-c18646912fe1.webp",
       "thumbnail": "portfolio-assets/uploads/72f239af-e6fe-4adc-8d06-c18646912fe1.webp",
@@ -265,7 +285,7 @@
     {
       "id": "3b39bfba-0bf4-4d8c-bfc0-8e10e4c294ff",
       "title": "114_中秋節",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/3b39bfba-0bf4-4d8c-bfc0-8e10e4c294ff.webp",
       "thumbnail": "portfolio-assets/uploads/3b39bfba-0bf4-4d8c-bfc0-8e10e4c294ff.webp",
@@ -275,7 +295,7 @@
     {
       "id": "f0132681-03ec-463e-80aa-ce203e23fd18",
       "title": "114_中秋節",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/f0132681-03ec-463e-80aa-ce203e23fd18.webp",
       "thumbnail": "portfolio-assets/uploads/f0132681-03ec-463e-80aa-ce203e23fd18.webp",
@@ -285,7 +305,7 @@
     {
       "id": "d509c6a4-9997-4128-b398-6d7130049e07",
       "title": "114_父親節",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/d509c6a4-9997-4128-b398-6d7130049e07.webp",
       "thumbnail": "portfolio-assets/uploads/d509c6a4-9997-4128-b398-6d7130049e07.webp",
@@ -295,7 +315,7 @@
     {
       "id": "9e43e558-2fde-4fc0-a727-0b81cb36a0ac",
       "title": "114_父親節",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/9e43e558-2fde-4fc0-a727-0b81cb36a0ac.webp",
       "thumbnail": "portfolio-assets/uploads/9e43e558-2fde-4fc0-a727-0b81cb36a0ac.webp",
@@ -305,7 +325,7 @@
     {
       "id": "ab482217-cfd4-4fed-b8a4-350a0c303a91",
       "title": "114_母親節",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/ab482217-cfd4-4fed-b8a4-350a0c303a91.webp",
       "thumbnail": "portfolio-assets/uploads/ab482217-cfd4-4fed-b8a4-350a0c303a91.webp",
@@ -315,7 +335,7 @@
     {
       "id": "fe65b8fa-9eb3-46b7-a41f-284b345c8d0b",
       "title": "114_教師節",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/fe65b8fa-9eb3-46b7-a41f-284b345c8d0b.webp",
       "thumbnail": "portfolio-assets/uploads/fe65b8fa-9eb3-46b7-a41f-284b345c8d0b.webp",
@@ -325,7 +345,7 @@
     {
       "id": "a674a79f-fa90-4d58-bf34-603c9cf52e2c",
       "title": "114_端午節",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/a674a79f-fa90-4d58-bf34-603c9cf52e2c.webp",
       "thumbnail": "portfolio-assets/uploads/a674a79f-fa90-4d58-bf34-603c9cf52e2c.webp",
@@ -335,7 +355,7 @@
     {
       "id": "9895b3a0-2427-4486-b571-5fba35346224",
       "title": "113_農曆新年",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/9895b3a0-2427-4486-b571-5fba35346224.webp",
       "thumbnail": "portfolio-assets/uploads/9895b3a0-2427-4486-b571-5fba35346224.webp",
@@ -345,7 +365,7 @@
     {
       "id": "618081ea-f085-4ae8-9408-dc4aed89c4c9",
       "title": "113_農曆新年",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/618081ea-f085-4ae8-9408-dc4aed89c4c9.webp",
       "thumbnail": "portfolio-assets/uploads/618081ea-f085-4ae8-9408-dc4aed89c4c9.webp",
@@ -355,7 +375,7 @@
     {
       "id": "8c7c7af9-5c77-46d1-9190-4937fefc61d2",
       "title": "113_農曆新年",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/8c7c7af9-5c77-46d1-9190-4937fefc61d2.webp",
       "thumbnail": "portfolio-assets/uploads/8c7c7af9-5c77-46d1-9190-4937fefc61d2.webp",
@@ -365,7 +385,7 @@
     {
       "id": "224fbcf4-01e2-4687-a63f-4ba2e25a3651",
       "title": "113_農曆新年",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/224fbcf4-01e2-4687-a63f-4ba2e25a3651.webp",
       "thumbnail": "portfolio-assets/uploads/224fbcf4-01e2-4687-a63f-4ba2e25a3651.webp",
@@ -375,7 +395,7 @@
     {
       "id": "26c6d7d6-886e-4afe-9d92-4af4d96c5e3f",
       "title": "113_國曆新年",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/26c6d7d6-886e-4afe-9d92-4af4d96c5e3f.webp",
       "thumbnail": "portfolio-assets/uploads/26c6d7d6-886e-4afe-9d92-4af4d96c5e3f.webp",
@@ -385,7 +405,7 @@
     {
       "id": "67da09d8-9391-49ca-b8e9-aca3356d9157",
       "title": "113_國曆新年",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/67da09d8-9391-49ca-b8e9-aca3356d9157.webp",
       "thumbnail": "portfolio-assets/uploads/67da09d8-9391-49ca-b8e9-aca3356d9157.webp",
@@ -395,7 +415,7 @@
     {
       "id": "199473cc-e2de-4427-8c48-7409f19fa86b",
       "title": "113_聖誕節",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/199473cc-e2de-4427-8c48-7409f19fa86b.webp",
       "thumbnail": "portfolio-assets/uploads/199473cc-e2de-4427-8c48-7409f19fa86b.webp",
@@ -405,7 +425,7 @@
     {
       "id": "cf2b6ad5-cf86-4aa1-9815-107d954a7279",
       "title": "113_聖誕節",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/cf2b6ad5-cf86-4aa1-9815-107d954a7279.webp",
       "thumbnail": "portfolio-assets/uploads/cf2b6ad5-cf86-4aa1-9815-107d954a7279.webp",
@@ -415,7 +435,7 @@
     {
       "id": "b2774a56-6b2d-4b8b-b6f2-78e5d666cf13",
       "title": "113_中秋節",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/b2774a56-6b2d-4b8b-b6f2-78e5d666cf13.webp",
       "thumbnail": "portfolio-assets/uploads/b2774a56-6b2d-4b8b-b6f2-78e5d666cf13.webp",
@@ -425,7 +445,7 @@
     {
       "id": "0edc111e-5721-436f-acb7-d72d22fe7708",
       "title": "113_教師節",
-      "category": "平面設計",
+      "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/0edc111e-5721-436f-acb7-d72d22fe7708.webp",
       "thumbnail": "portfolio-assets/uploads/0edc111e-5721-436f-acb7-d72d22fe7708.webp",
@@ -440,7 +460,7 @@
       "image": "portfolio-assets/butterfly.webp",
       "thumbnail": "portfolio-assets/butterfly-thumb.webp",
       "link": "",
-      "featured": true
+      "featured": false
     },
     {
       "id": "onion",
