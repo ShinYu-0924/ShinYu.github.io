@@ -3,34 +3,25 @@
 <body class="bento studio-public original-cover-layout"><div id="draftnotice"></div><section class="original-cover" id="home" aria-label="首頁">
 <div class="cover-container"><h1 id="cover-name">Shin Yu</h1><p id="cover-subtitle">I'm a passionate <span>project manager</span> from Keelung</p>
 <nav class="cover-nav" aria-label="首頁導覽"><a href="#home" aria-current="page">Home</a><a href="#about">About</a><a href="#resume">Resume</a><a href="#projects">Projects</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a></nav></div>
-</section><header class="mainnav"><a class="brand" href="#home"><span class="brand-name">SHIN YU.</span><span class="brand-sub">杜欣育</span></a><nav aria-label="網站導覽"><a href="#home">Home</a><a href="#about">About</a><a href="#resume">Resume</a><a href="#projects">Projects</a><a href="#portfolio">Portfolio</a></nav><a class="navcontact" href="#contact">Contact</a></header><main id="site"><div class="public-error">載入作品集…</div></main><dialog id="detail-dialog" aria-labelledby="dialog-title"><div class="dialog-inner"><button class="close" aria-label="關閉詳細資訊">×</button><div id="dialog-body"></div></div></dialog><dialog id="gallery-dialog" class="gallery-dialog" aria-labelledby="gallery-title">
+</section><header class="mainnav"><a class="brand" href="#home"><span class="brand-name">SHIN YU.</span><span class="brand-sub">杜欣育</span></a><nav aria-label="網站導覽"><a href="#home">Home</a><a href="#about">About</a><a href="#resume">Resume</a><a href="#projects">Projects</a><a href="#portfolio">Portfolio</a></nav><a class="navcontact" href="#contact">Contact</a></header><main id="site"><div class="public-error">載入作品集…</div></main><dialog id="detail-dialog" aria-labelledby="dialog-title"><div class="dialog-inner"><button class="close" aria-label="關閉詳細資訊">×</button><div id="dialog-body"></div></div></dialog><dialog id="gallery-dialog" class="gallery-dialog" aria-labelledby="gallery-title" aria-describedby="gallery-help">
   <div class="gallery-viewer">
     <header class="gallery-top">
-      <div class="gallery-heading"><span id="gallery-category" class="gallery-category"></span><h2 id="gallery-title"></h2></div>
-      <div class="gallery-actions">
-        <span id="gallery-counter" role="status" aria-live="polite"></span>
-        <button type="button" id="gallery-play" class="gallery-control" aria-label="自動播放"><span aria-hidden="true" id="gallery-play-icon">▶</span><span id="gallery-play-label">播放</span></button>
-        <button type="button" id="gallery-close" class="gallery-control gallery-close" aria-label="關閉幻燈片">×</button>
-      </div>
+      <span id="gallery-category" class="visually-hidden"></span>
+      <h2 id="gallery-title" class="visually-hidden">作品放大檢視</h2>
+      <span id="gallery-counter" role="status" aria-live="polite"></span>
+      <button type="button" id="gallery-play" hidden aria-label="播放或暫停幻燈片"><span id="gallery-play-icon" aria-hidden="true">▶</span><span id="gallery-play-label">播放</span></button>
+      <button type="button" id="gallery-close" class="gallery-close" aria-label="關閉作品檢視" title="關閉（Esc）">×</button>
     </header>
-    <div class="gallery-toolbox" role="toolbar" aria-label="作品檢視工具">
-      <span class="gallery-tool-hint">點擊圖片放大 · 滾輪縮放 · 拖曳檢視</span>
-      <div class="gallery-zoom-actions">
-        <button type="button" id="gallery-zoom-out" class="gallery-control gallery-tool" aria-label="縮小圖片" title="縮小圖片（－）">−</button>
-        <output id="gallery-zoom-level" class="gallery-zoom-level" aria-live="polite">100%</output>
-        <button type="button" id="gallery-zoom-in" class="gallery-control gallery-tool" aria-label="放大圖片" title="放大圖片（＋）">＋</button>
-        <button type="button" id="gallery-reset" class="gallery-control gallery-reset" title="恢復符合視窗大小（0）">適合大小</button>
-        <button type="button" id="gallery-focus" class="gallery-control gallery-focus-btn" aria-pressed="false" title="隱藏下方說明與縮圖，增加檢視空間">專注檢視</button>
-        <button type="button" id="gallery-fullscreen" class="gallery-control gallery-fullscreen-btn" aria-pressed="false" title="全螢幕檢視（F）">⛶ 全螢幕</button>
-        <a id="gallery-original" class="gallery-control gallery-original" href="#" target="_blank" rel="noopener noreferrer" title="在新分頁開啟原始圖片">開啟原圖 ↗</a>
-      </div>
-    </div>
     <div class="gallery-stage" id="gallery-stage">
-      <button type="button" class="gallery-direction gallery-prev" id="gallery-prev" aria-label="上一張作品"><span aria-hidden="true">‹</span></button>
-      <figure class="gallery-picture" id="gallery-picture" aria-label="作品圖片，可點擊放大或拖曳檢視"><img id="gallery-image" alt="" draggable="false"></figure>
-      <button type="button" class="gallery-direction gallery-next" id="gallery-next" aria-label="下一張作品"><span aria-hidden="true">›</span></button>
+      <button type="button" class="gallery-direction gallery-prev" id="gallery-prev" aria-label="上一張作品" title="上一張（←）"><span aria-hidden="true">‹</span></button>
+      <figure class="gallery-picture" id="gallery-picture" aria-label="作品圖片，滑鼠滾輪可縮放，放大後可拖曳，雙擊可還原">
+        <img id="gallery-image" alt="" draggable="false">
+      </figure>
+      <button type="button" class="gallery-direction gallery-next" id="gallery-next" aria-label="下一張作品" title="下一張（→）"><span aria-hidden="true">›</span></button>
     </div>
-    <div class="gallery-caption"><p id="gallery-description"></p><a id="gallery-link" class="textlink" target="_blank" rel="noopener noreferrer" hidden>查看相關連結</a></div>
-    <div class="gallery-thumbs" id="gallery-thumbs" aria-label="作品縮圖"></div>
+    <p id="gallery-help" class="gallery-hint">滾輪縮放 · 拖曳移動 · 雙擊還原</p>
+    <div class="gallery-caption" hidden><p id="gallery-description"></p><a id="gallery-link" target="_blank" rel="noopener noreferrer" hidden>查看相關連結</a></div>
+    <div class="gallery-thumbs" id="gallery-thumbs" hidden aria-label="作品縮圖"></div>
+    <a id="gallery-original" href="#" target="_blank" rel="noopener noreferrer" hidden>原圖</a>
   </div>
 </dialog><script src="portfolio-store.js"></script><script src="portfolio.js"></script></body></html>
