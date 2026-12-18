@@ -27,7 +27,7 @@
  q('#cover-subtitle').innerHTML=hi>=0?esc(coverSubtitle.slice(0,hi))+'<span>'+esc(coverEmphasis)+'</span>'+esc(coverSubtitle.slice(hi+coverEmphasis.length)):esc(coverSubtitle);
  const metric=(m,i)=>'<article class="result-metric '+(m.color==='blue'?'metric-blue':'metric-mint')+'"><div class="result-number">'+esc(m.value)+' <span>'+esc(m.unit)+'</span></div><h3>'+text(m.label)+'</h3>'+(m.note?'<p>'+text(m.note)+'</p>':'')+'</article>';
  const project=(w,i)=>'<article class="case-entry '+(i%2?'case-blue':'case-mint')+'"><h3><button type="button" class="case-heading" data-detail="'+esc(w.id)+'" aria-label="'+esc('查看'+w.title+'詳細資訊')+'">'+esc(w.title)+'</button></h3><div class="case-rule"></div><p>'+text(w.description)+'</p></article>';
- const work=(w)=>'<button type="button" class="work" data-category="'+esc(w.category)+'" data-detail="'+esc(w.id)+'" aria-label="查看 '+esc(w.title)+' 完整作品與縮放檢視"><div class="work-img">'+image(w.imageData||w.thumbnail||w.image,w.title+'作品')+'<span class="work-zoom-hint" aria-hidden="true">⤢ 查看細節</span></div><div class="work-caption"><h3>'+esc(w.title)+'</h3><span>'+esc(w.category)+'</span></div></button>';
+ const work=(w)=>'<button type="button" class="work" data-category="'+esc(w.category)+'" data-detail="'+esc(w.id)+'" aria-label="查看 '+esc(w.title)+' 作品完整檢視"><div class="work-img">'+image(w.imageData||w.thumbnail||w.image,w.title+'作品')+'<span class="work-zoom-hint" aria-hidden="true">檢視作品</span></div><div class="work-caption"><h3>'+esc(w.title)+'</h3><span>'+esc(w.category)+'</span></div></button>';
  const video=(w)=>S.safeLink(w.link)?'<a class="video-card" href="'+esc(S.safeLink(w.link))+'" target="_blank" rel="noopener noreferrer"><span class="play" aria-hidden="true">▶</span><div><h4>'+esc(w.title)+'</h4><p>'+text(w.description)+'</p><span class="video-action">觀看作品</span></div></a>':'';
  const timeline=(w,education=false)=>{
   const title=education?[w.organization,w.role].filter(Boolean).join(' '):w.role||w.organization;
@@ -60,99 +60,91 @@
  const gallery=q('#gallery-dialog'),stage=q('#gallery-stage'),thumbs=q('#gallery-thumbs'),picture=q('#gallery-picture'),viewedImg=q('#gallery-image');
  const photo=w=>S.image(w.imageData||w.image||w.thumbnail);
  let category='all',slides=[],slideIndex=0,timer=null,playing=false,galleryFocus=null;
- // The image remains inside its existing <dialog>; only its magnification/pan changes.
- // Clamps keep panning focused on actual picture content, not empty margins.
- const MIN_ZOOM=1,MAX_ZOOM=5;
- let zoom=1,panX=0,panY=0,lastDragMoved=false,preventNextTap=false;
+ // Original-gallery style: unobtrusive dark lightbox, natural wheel zoom and pointer panning.
+ const MIN_ZOOM=1,MAX_ZOOM=6;
+ let zoom=1,panX=0,panY=0,preventNextTap=false,lastDragMoved=false;
  const pointers=new Map();let dragStart=null,pinchStart=null;
  function clampPan(){
   if(zoom<=1){panX=0;panY=0;return}
   const w=picture.clientWidth,h=picture.clientHeight;
   if(!w||!h||!viewedImg.naturalWidth||!viewedImg.naturalHeight)return;
-  const scale=Math.min(w/viewedImg.naturalWidth,h/viewedImg.naturalHeight);
-  const visibleW=viewedImg.naturalWidth*scale,visibleH=viewedImg.naturalHeight*scale;
-  const mx=Math.max(0,(visibleW*zoom-w)/2),my=Math.max(0,(visibleH*zoom-h)/2);
+  const fit=Math.min(w/viewedImg.naturalWidth,h/viewedImg.naturalHeight);
+  const iw=viewedImg.naturalWidth*fit,ih=viewedImg.naturalHeight*fit;
+  const mx=Math.max(0,(iw*zoom-w)/2),my=Math.max(0,(ih*zoom-h)/2);
   panX=Math.max(-mx,Math.min(mx,panX));panY=Math.max(-my,Math.min(my,panY));
  }
  function applyZoom(){
   clampPan();
-  viewedImg.style.transform='translate('+panX+'px,'+panY+'px) scale('+zoom+')';
-  picture.classList.toggle('is-zoomed',zoom>1);
-  q('#gallery-zoom-level').textContent=Math.round(zoom*100)+'%';
-  q('#gallery-zoom-out').disabled=zoom<=MIN_ZOOM;
-  q('#gallery-zoom-in').disabled=zoom>=MAX_ZOOM;
-  q('#gallery-reset').disabled=zoom===1;
+  viewedImg.style.transform='translate3d('+panX+'px,'+panY+'px,0) scale('+zoom+')';
+  picture.classList.toggle('is-zoomed',zoom>1.005);
+  picture.setAttribute('aria-label','作品圖片，目前放大倍率 '+Math.round(zoom*100)+'%；滾輪可縮放、拖曳可移動、雙擊可還原');
  }
- function setZoom(value,manual=true){
-  if(manual)stopPlay();
-  zoom=Math.max(MIN_ZOOM,Math.min(MAX_ZOOM,Math.round(value*4)/4));
-  applyZoom();
+ function setZoom(value,anchorX=null,anchorY=null){
+  stopPlay();
+  const next=Math.max(MIN_ZOOM,Math.min(MAX_ZOOM,value));
+  if(Math.abs(next-zoom)<.00001)return;
+  if(anchorX!==null&&anchorY!==null){
+   const rect=picture.getBoundingClientRect();
+   const cx=anchorX-rect.left-rect.width/2,cy=anchorY-rect.top-rect.height/2;
+   panX=cx-(cx-panX)*next/zoom;
+   panY=cy-(cy-panY)*next/zoom;
+  }
+  zoom=next;applyZoom();
  }
  function resetZoom(){zoom=1;panX=panY=0;pointers.clear();dragStart=pinchStart=null;applyZoom()}
- function syncFullscreen(){
-  const on=document.fullscreenElement===gallery||gallery.classList.contains('gallery-fullscreen-fallback');
-  const button=q('#gallery-fullscreen');button.setAttribute('aria-pressed',String(on));
-  button.textContent=on?'⛶ 離開全螢幕':'⛶ 全螢幕';
-  requestAnimationFrame(applyZoom);
- }
- async function toggleFullscreen(){
-  if(document.fullscreenElement===gallery){await document.exitFullscreen();return}
-  if(gallery.classList.contains('gallery-fullscreen-fallback')){gallery.classList.remove('gallery-fullscreen-fallback');syncFullscreen();return}
-  if(gallery.requestFullscreen){try{await gallery.requestFullscreen();syncFullscreen();return}catch(e){/* In-app browsers may deny Fullscreen API. */}}
-  gallery.classList.add('gallery-fullscreen-fallback');syncFullscreen();
- }
- document.addEventListener('fullscreenchange',syncFullscreen);
- q('#gallery-zoom-in').onclick=()=>setZoom(zoom+.5);
- q('#gallery-zoom-out').onclick=()=>setZoom(zoom-.5);
- q('#gallery-reset').onclick=()=>{stopPlay();resetZoom()};
- q('#gallery-fullscreen').onclick=toggleFullscreen;
- q('#gallery-focus').onclick=()=>{
-  const next=gallery.classList.toggle('gallery-focus');
-  q('#gallery-focus').setAttribute('aria-pressed',String(next));
-  q('#gallery-focus').textContent=next?'顯示說明':'專注檢視';
-  requestAnimationFrame(applyZoom);
- };
  viewedImg.addEventListener('load',applyZoom);
  window.addEventListener('resize',()=>{if(gallery.open)applyZoom()});
- // Scroll to zoom, drag to pan, pinch on touch, and tap/double-click to magnify.
- picture.addEventListener('wheel',e=>{if(!gallery.open)return;e.preventDefault();setZoom(zoom+(e.deltaY<0?.5:-.5))},{passive:false});
+ // Fine-grained trackpad and mouse-wheel zoom centered where the visitor points.
+ picture.addEventListener('wheel',e=>{
+  if(!gallery.open)return;
+  e.preventDefault();
+  const delta=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?700:1);
+  const factor=Math.exp(-Math.max(-400,Math.min(400,delta))/520);
+  setZoom(zoom*factor,e.clientX,e.clientY);
+ },{passive:false});
  picture.addEventListener('pointerdown',e=>{
   if(e.pointerType==='mouse'&&e.button!==0)return;
   pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
   picture.setPointerCapture?.(e.pointerId);
   if(pointers.size===1){dragStart={x:e.clientX,y:e.clientY,panX,panY};lastDragMoved=false;preventNextTap=false}
   if(pointers.size===2){
-   const pts=[...pointers.values()];pinchStart={distance:Math.hypot(pts[1].x-pts[0].x,pts[1].y-pts[0].y)||1,zoom};
-   preventNextTap=true;stopPlay()
+   const pts=[...pointers.values()];
+   pinchStart={distance:Math.hypot(pts[1].x-pts[0].x,pts[1].y-pts[0].y)||1,zoom};
+   preventNextTap=true;stopPlay();
   }
  });
  picture.addEventListener('pointermove',e=>{
   if(!pointers.has(e.pointerId))return;
   pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
   if(pointers.size===2&&pinchStart){
-   const pts=[...pointers.values()],distance=Math.hypot(pts[1].x-pts[0].x,pts[1].y-pts[0].y)||1;
-   setZoom(pinchStart.zoom*distance/pinchStart.distance);return
+   const pts=[...pointers.values()];
+   const distance=Math.hypot(pts[1].x-pts[0].x,pts[1].y-pts[0].y)||1;
+   const centerX=(pts[0].x+pts[1].x)/2,centerY=(pts[0].y+pts[1].y)/2;
+   // Use a continuously updated distance baseline to preserve a smooth pinch anchor.
+   const next=Math.max(MIN_ZOOM,Math.min(MAX_ZOOM,pinchStart.zoom*distance/pinchStart.distance));
+   setZoom(next,centerX,centerY);return;
   }
   if(zoom>1&&dragStart){
    const dx=e.clientX-dragStart.x,dy=e.clientY-dragStart.y;
    if(Math.hypot(dx,dy)>7){lastDragMoved=true;preventNextTap=true}
-   panX=dragStart.panX+dx;panY=dragStart.panY+dy;applyZoom()
+   panX=dragStart.panX+dx;panY=dragStart.panY+dy;applyZoom();
   }
  });
  function endPointer(e){
-  const start=dragStart;const wasSingle=pointers.size===1;
+  const start=dragStart,wasSingle=pointers.size===1;
   pointers.delete(e.pointerId);
   if(wasSingle&&zoom===1&&e.pointerType==='touch'&&start&&!preventNextTap){
    const dx=e.clientX-start.x,dy=e.clientY-start.y;
    if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.3){preventNextTap=true;manualSlide(slideIndex+(dx<0?1:-1))}
   }
   if(pointers.size<2)pinchStart=null;
+  if(pointers.size===1){const remaining=[...pointers.values()][0];dragStart={x:remaining.x,y:remaining.y,panX,panY};preventNextTap=true}
   if(!pointers.size)dragStart=null;
  }
  picture.addEventListener('pointerup',endPointer);
  picture.addEventListener('pointercancel',e=>{pointers.delete(e.pointerId);pinchStart=null;dragStart=null;preventNextTap=true});
- picture.addEventListener('click',()=>{if(preventNextTap||lastDragMoved){preventNextTap=lastDragMoved=false;return}setZoom(zoom===1?2:1)});
-
+ // Double click is deliberate reset; no single-click jumpy magnification.
+ picture.addEventListener('dblclick',e=>{e.preventDefault();stopPlay();resetZoom()});
  const filtered=()=>works.filter(w=>(category==='all'||w.category===category)&&photo(w));
  function syncLaunch(){const launch=q('#slideshow-launch');launch.disabled=!filtered().length}
  function updatePlay(){
@@ -168,25 +160,18 @@
   slideIndex=(n+slides.length)%slides.length;const w=slides[slideIndex];resetZoom();
   q('#gallery-title').textContent=w.title;
   q('#gallery-category').textContent=w.category||'作品';
-  q('#gallery-counter').textContent=(slideIndex+1)+' / '+slides.length;
+  q('#gallery-counter').textContent=(slideIndex+1)+'/'+slides.length;
   const img=q('#gallery-image');img.alt=w.title+'完整作品';img.src=photo(w);
-  const orig=q('#gallery-original'),full=photo(w);
-  orig.hidden=!full||full.startsWith('data:');
-  if(!orig.hidden)orig.href=full;else orig.removeAttribute('href');
   q('#gallery-description').textContent=w.description||'';
   const link=q('#gallery-link'),href=S.safeLink(w.link);link.hidden=!href;if(href)link.href=href;else link.removeAttribute('href');
   q('#gallery-prev').disabled=q('#gallery-next').disabled=slides.length<2;
-  thumbs.querySelectorAll('button').forEach((b,i)=>{b.classList.toggle('selected',i===slideIndex);b.setAttribute('aria-current',i===slideIndex?'true':'false')});
-  const current=thumbs.querySelectorAll('button')[slideIndex];
-  if(current)thumbs.scrollLeft=current.offsetLeft-thumbs.offsetLeft-(thumbs.clientWidth-current.offsetWidth)/2;
   if(slides.length>1){const preload=new Image();preload.src=photo(slides[(slideIndex+1)%slides.length])}
  }
  function openGallery(id,autoplay=false,allCategories=false){
   slides=allCategories?works.filter(photo):filtered();if(!slides.length)return false;
   const idx=id===null?0:slides.findIndex(w=>w.id===id);if(idx<0)return false;
   galleryFocus=document.activeElement;
-  thumbs.innerHTML=slides.map((w,i)=>'<button type="button" class="gallery-thumb" data-slide-index="'+i+'" aria-label="瀏覽 '+esc(w.title)+'">'+image(w.imageData||w.thumbnail||w.image,w.title+'縮圖')+'</button>').join('');
-  stopPlay();gallery.showModal();document.body.classList.add('gallery-is-open');gallery.classList.remove('gallery-focus');q('#gallery-focus').setAttribute('aria-pressed','false');q('#gallery-focus').textContent='專注檢視';renderSlide(idx);q('#gallery-close').focus({preventScroll:true});if(autoplay)startPlay();return true;
+  stopPlay();gallery.showModal();document.body.classList.add('gallery-is-open');renderSlide(idx);q('#gallery-close').focus({preventScroll:true});if(autoplay)startPlay();return true;
  }
  function manualSlide(i){stopPlay();renderSlide(i)}
  q('#gallery-prev').onclick=()=>manualSlide(slideIndex-1);
@@ -194,7 +179,6 @@
  q('#gallery-play').onclick=()=>playing?stopPlay():startPlay();
  q('#gallery-close').onclick=()=>gallery.close();
  q('#slideshow-launch').onclick=()=>openGallery(null,true);
- thumbs.addEventListener('click',e=>{const b=e.target.closest('[data-slide-index]');if(b)manualSlide(Number(b.dataset.slideIndex))});
  gallery.addEventListener('keydown',e=>{
   if(e.target.matches('input,textarea,select'))return;
   if(e.key==='ArrowLeft'){e.preventDefault();manualSlide(slideIndex-1)}
@@ -204,11 +188,11 @@
   else if(e.key==='+'||e.key==='='||e.code==='NumpadAdd'){e.preventDefault();setZoom(zoom+.5)}
   else if(e.key==='-'||e.code==='NumpadSubtract'){e.preventDefault();setZoom(zoom-.5)}
   else if(e.key==='0'){e.preventDefault();stopPlay();resetZoom()}
-  else if(e.key.toLowerCase()==='f'){e.preventDefault();toggleFullscreen()}
+  else if(e.key===' '){e.preventDefault();playing?stopPlay():startPlay()}
  });
 
  gallery.addEventListener('click',e=>{if(e.target===gallery)gallery.close()});
- gallery.addEventListener('close',()=>{stopPlay();resetZoom();gallery.classList.remove('gallery-focus','gallery-fullscreen-fallback');if(document.fullscreenElement===gallery)document.exitFullscreen().catch(()=>{});document.body.classList.remove('gallery-is-open');galleryFocus?.focus({preventScroll:true})});
+ gallery.addEventListener('close',()=>{stopPlay();resetZoom();document.body.classList.remove('gallery-is-open');galleryFocus?.focus({preventScroll:true})});
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&gallery.open)stopPlay()});
  document.addEventListener('click',e=>{
   const b=e.target.closest('[data-detail]');
