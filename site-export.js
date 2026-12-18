@@ -26,7 +26,7 @@ window.SiteExport=(()=>{
   const end=new Uint8Array(22),e=new DataView(end.buffer);e.setUint32(0,0x06054b50,true);e.setUint16(8,entries.size,true);e.setUint16(10,entries.size,true);e.setUint32(12,dirSize,true);e.setUint32(16,offset,true);
   return new Blob([...local,...central,end],{type:'application/zip'});
  }
- const scripts=['index.html','portfolio.css','portfolio.js','portfolio-store.js','admin.html','admin.css','admin.js','site-export.js','github-publish.js','GITHUB-PAGES-GUIDE.md'];
+ const scripts=['index.html','portfolio.css','portfolio.js','portfolio-store.js','admin.html','admin.css','admin.js','site-export.js','github-publish.js','cloud-drafts.js'];
  const validAsset=p=>typeof p==='string'&&/^portfolio-assets\/[a-zA-Z0-9_./-]+\.webp$/.test(p)&&!p.includes('..');
  // Convert draft images into real image files, so index.html works after upload.
  function prepare(source){
@@ -43,6 +43,7 @@ window.SiteExport=(()=>{
    images.set(path,bytes);obj[pathKey]=path;delete obj[dataKey];return path;
   }
   extract(data.profile,'portraitData','photo','portrait');
+  if(data.theme)extract(data.theme,'coverImageData','coverImage','cover');
   for(const list of [data.works,data.projects])for(const w of list){const path=extract(w,'imageData','image',w.id);if(path)w.thumbnail=path}
   return {data,images}
  }
@@ -51,7 +52,7 @@ window.SiteExport=(()=>{
   const res=await fetch('studio-manifest.json',{cache:'no-store'});if(!res.ok)throw new Error('無法讀取網站安裝清單。');
   const manifest=await res.json();
   const baseAssets=(manifest.files||[]).filter(p=>validAsset(p)&&!p.startsWith('portfolio-assets/uploads/'));
-  const references=new Set([...baseAssets,'portfolio-assets/original-cover.webp']);
+  const references=new Set([...baseAssets,'portfolio-assets/original-cover.webp','portfolio-assets/brush-alpha.webp']);
   function reference(p){if(validAsset(p))references.add(p)}
   reference(data.profile.photo);
   for(const list of [data.works,data.projects])for(const w of list){reference(w.image);reference(w.thumbnail)}
