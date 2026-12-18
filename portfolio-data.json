@@ -3,20 +3,13 @@
   "profile": {
     "name": "杜欣育",
     "english": "SHIN YU",
-    "headline": "用數據與設計，讓行政更有效率。",
-    "tagline": "高等教育行政・專案管理・視覺設計",
-    "intro": "我是杜欣育，畢業於淡江大學教育科技所，現任國立臺北教育大學教育部教學實踐研究計畫北部區域基地專責執行窗口。結合專案管理、研究分析、視覺設計及數位工具應用，將教育現場需求轉化為可執行、可持續的行政支持服務。",
+    "headline": "以數位優化流程，以設計提升溝通。",
+    "tagline": "教育行政・專案管理・視覺設計",
+    "intro": "我是杜欣育，畢業於淡江大學教育科技所，現任國立臺北教育大學之教育部教學實踐研究計畫北部區域基地專責執行窗口。結合專案管理、研究分析、視覺設計及數位工具應用，將教育現場需求轉化為可執行、可持續的行政支持服務。",
     "email": "dushinyu@gmail.com",
     "photo": "portfolio-assets/portrait.webp",
     "portraitData": "",
     "skills": [
-      "專案管理",
-      "行政協調",
-      "活動籌辦",
-      "經費核銷",
-      "評鑑支援",
-      "研究方法",
-      "統計分析",
       "Photoshop",
       "Illustrator",
       "Canva",
@@ -27,13 +20,16 @@
       "Adobe Certified Associate（Photoshop，108.06.28）",
       "NCDA 相關專業證照（正式名稱待確認）"
     ],
-    "affiliation": "國立臺北教育大學｜研究發展處綜合企劃組",
+    "affiliation": "國立臺北教育大學｜計畫專任人員",
     "coreSkills": [
       "專案管理",
       "跨校協調",
       "數位行政",
       "視覺設計"
-    ]
+    ],
+    "coverName": "Shin Yu",
+    "coverSubtitle": "I connect project management, visual design, and digital innovation.",
+    "coverEmphasis": "project management"
   },
   "metrics": [
     {
@@ -168,6 +164,116 @@
   ],
   "works": [
     {
+      "id": "e4551959-30ab-44fc-8fb7-25a5cee1dc95",
+      "title": "114年國曆新年賀卡",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/e4551959-30ab-44fc-8fb7-25a5cee1dc95.webp",
+      "thumbnail": "portfolio-assets/uploads/e4551959-30ab-44fc-8fb7-25a5cee1dc95.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "a70e98a5-d5e4-4cc2-8ba2-9cf792d04094",
+      "title": "114年國曆新年賀卡",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/a70e98a5-d5e4-4cc2-8ba2-9cf792d04094.webp",
+      "thumbnail": "portfolio-assets/uploads/a70e98a5-d5e4-4cc2-8ba2-9cf792d04094.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "a2a0ff6a-efed-4d1f-aa55-e86547efa0ae",
+      "title": "114年教師節賀卡",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/a2a0ff6a-efed-4d1f-aa55-e86547efa0ae.webp",
+      "thumbnail": "portfolio-assets/uploads/a2a0ff6a-efed-4d1f-aa55-e86547efa0ae.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "5a41f7ca-a19b-4e97-93ce-e5c0639b5b20",
+      "title": "114年教師節賀卡",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/5a41f7ca-a19b-4e97-93ce-e5c0639b5b20.webp",
+      "thumbnail": "portfolio-assets/uploads/5a41f7ca-a19b-4e97-93ce-e5c0639b5b20.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "8417b462-c0f6-4cce-8c96-718dd20e3c05",
+      "title": "114年中秋節賀卡",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/8417b462-c0f6-4cce-8c96-718dd20e3c05.webp",
+      "thumbnail": "portfolio-assets/uploads/8417b462-c0f6-4cce-8c96-718dd20e3c05.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "f66a57a7-554c-4969-aed0-3965533989ec",
+      "title": "114年中秋節賀卡",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/f66a57a7-554c-4969-aed0-3965533989ec.webp",
+      "thumbnail": "portfolio-assets/uploads/f66a57a7-554c-4969-aed0-3965533989ec.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "cefabe66-9082-4acc-8633-d32e7c6429f0",
+      "title": "114年父親節賀卡",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/cefabe66-9082-4acc-8633-d32e7c6429f0.webp",
+      "thumbnail": "portfolio-assets/uploads/cefabe66-9082-4acc-8633-d32e7c6429f0.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "762fa68a-7fa3-48f8-a4c1-d95e4215bbd3",
+      "title": "114年父親節賀卡",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/762fa68a-7fa3-48f8-a4c1-d95e4215bbd3.webp",
+      "thumbnail": "portfolio-assets/uploads/762fa68a-7fa3-48f8-a4c1-d95e4215bbd3.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "f1e510f4-1b6c-4e2b-b2d1-8a78df3badb8",
+      "title": "114年母親節賀卡",
+      "category": "平面設計",
+      "description": "",
+      "image": "portfolio-assets/uploads/f1e510f4-1b6c-4e2b-b2d1-8a78df3badb8.webp",
+      "thumbnail": "portfolio-assets/uploads/f1e510f4-1b6c-4e2b-b2d1-8a78df3badb8.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "aa904e9f-d795-4462-8350-55bce2e6c57e",
+      "title": "113年國曆新年賀卡",
+      "category": "平面設計",
+      "description": "",
+      "link": "",
+      "featured": false,
+      "image": "portfolio-assets/uploads/aa904e9f-d795-4462-8350-55bce2e6c57e-d75ab0af-9f71-4abb-b135-46c7dc1fa634.webp",
+      "thumbnail": "portfolio-assets/uploads/aa904e9f-d795-4462-8350-55bce2e6c57e-d75ab0af-9f71-4abb-b135-46c7dc1fa634.webp"
+    },
+    {
+      "id": "a236e6ba-4a22-4cfb-943d-d5aedaa75d35",
+      "title": "113年中秋節賀卡",
+      "category": "平面設計",
+      "description": "",
+      "link": "",
+      "featured": false,
+      "image": "portfolio-assets/uploads/a236e6ba-4a22-4cfb-943d-d5aedaa75d35-1c985c23-f2eb-4fd1-aa6e-57e23186071a.webp",
+      "thumbnail": "portfolio-assets/uploads/a236e6ba-4a22-4cfb-943d-d5aedaa75d35-1c985c23-f2eb-4fd1-aa6e-57e23186071a.webp"
+    },
+    {
       "id": "9442d0cf-a508-4de1-bf3d-7886a84da116",
       "title": "113年聖誕節賀卡",
       "category": "平面設計",
@@ -234,16 +340,6 @@
       "description": "深色背景與線條構成的視覺作品。",
       "image": "portfolio-assets/red-mountain.webp",
       "thumbnail": "portfolio-assets/red-mountain-thumb.webp",
-      "link": "",
-      "featured": false
-    },
-    {
-      "id": "coconut",
-      "title": "Coconut Exhibition",
-      "category": "平面設計",
-      "description": "以熱帶植物與椰子為主題的視覺設計。",
-      "image": "portfolio-assets/coconut.webp",
-      "thumbnail": "portfolio-assets/coconut-thumb.webp",
       "link": "",
       "featured": false
     },
