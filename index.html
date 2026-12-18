@@ -13,12 +13,24 @@
         <button type="button" id="gallery-close" class="gallery-control gallery-close" aria-label="關閉幻燈片">×</button>
       </div>
     </header>
+    <div class="gallery-toolbox" role="toolbar" aria-label="作品檢視工具">
+      <span class="gallery-tool-hint">點擊圖片放大 · 滾輪縮放 · 拖曳檢視</span>
+      <div class="gallery-zoom-actions">
+        <button type="button" id="gallery-zoom-out" class="gallery-control gallery-tool" aria-label="縮小圖片" title="縮小圖片（－）">−</button>
+        <output id="gallery-zoom-level" class="gallery-zoom-level" aria-live="polite">100%</output>
+        <button type="button" id="gallery-zoom-in" class="gallery-control gallery-tool" aria-label="放大圖片" title="放大圖片（＋）">＋</button>
+        <button type="button" id="gallery-reset" class="gallery-control gallery-reset" title="恢復符合視窗大小（0）">適合大小</button>
+        <button type="button" id="gallery-focus" class="gallery-control gallery-focus-btn" aria-pressed="false" title="隱藏下方說明與縮圖，增加檢視空間">專注檢視</button>
+        <button type="button" id="gallery-fullscreen" class="gallery-control gallery-fullscreen-btn" aria-pressed="false" title="全螢幕檢視（F）">⛶ 全螢幕</button>
+        <a id="gallery-original" class="gallery-control gallery-original" href="#" target="_blank" rel="noopener noreferrer" title="在新分頁開啟原始圖片">開啟原圖 ↗</a>
+      </div>
+    </div>
     <div class="gallery-stage" id="gallery-stage">
       <button type="button" class="gallery-direction gallery-prev" id="gallery-prev" aria-label="上一張作品"><span aria-hidden="true">‹</span></button>
-      <figure class="gallery-picture"><img id="gallery-image" alt="" draggable="false"></figure>
+      <figure class="gallery-picture" id="gallery-picture" aria-label="作品圖片，可點擊放大或拖曳檢視"><img id="gallery-image" alt="" draggable="false"></figure>
       <button type="button" class="gallery-direction gallery-next" id="gallery-next" aria-label="下一張作品"><span aria-hidden="true">›</span></button>
     </div>
     <div class="gallery-caption"><p id="gallery-description"></p><a id="gallery-link" class="textlink" target="_blank" rel="noopener noreferrer" hidden>查看相關連結</a></div>
     <div class="gallery-thumbs" id="gallery-thumbs" aria-label="作品縮圖"></div>
   </div>
-</dialog><script src="portfolio-store.js"></script><script src="portfolio.js"></script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6bed815bf2193a2',t:'MTc5NzYwNDAwMg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6bed815bf2193a2',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
+</dialog><script src="portfolio-store.js"></script><script src="portfolio.js"></script></body></html>
