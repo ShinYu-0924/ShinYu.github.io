@@ -19,7 +19,7 @@
  document.body.style.setProperty('--portfolio-columns',String(th.columns));
  const coverEl=q('.original-cover');if(th.coverMode==='photo'&&S.image(th.coverImageData||th.coverImage))coverEl.style.backgroundImage='linear-gradient(90deg,rgba(4,13,17,.67),rgba(4,13,17,.12)),url("'+S.image(th.coverImageData||th.coverImage)+'")';
 
- document.title=p.name+'｜個人作品集';q('.brand-name').textContent=p.english+'.';q('.brand-sub').textContent=p.name;
+ document.title="Shin Yu's portfolio";q('.brand-name').textContent=p.english+'.';q('.brand-sub').textContent=p.name;
  const coverName=p.coverName??p.english.toLowerCase().replace(/\b[a-z]/g,c=>c.toUpperCase());
  const coverSubtitle=p.coverSubtitle??"I'm a passionate project manager from Keelung",coverEmphasis=p.coverEmphasis??'project manager';
  q('#cover-name').textContent=coverName;
