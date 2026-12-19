@@ -5,7 +5,7 @@
     "english": "SHIN YU DU",
     "headline": "以數位優化流程，以設計提升溝通。",
     "tagline": "教育行政・專案管理・視覺設計",
-    "intro": "我是杜欣育，畢業於淡江大學教育科技所，現任國立臺北教育大學教育部教學實踐研究計畫北部區域基地專責執行窗口。結合專案管理、研究分析、視覺設計及數位工具應用，將教育現場需求轉化為可執行、可持續的行政支持服務。",
+    "intro": "我是杜欣育，畢業於淡江大學教育科技所，現任國立臺北教育大學教育部教學實踐研究計畫北部區域基地專責執行窗口。結合專案管理、統計分析、視覺設計及數位工具應用，將教育現場需求轉化為可執行、可持續的行政支持服務。",
     "email": "dushinyu@gmail.com",
     "photo": "portfolio-assets/portrait.webp",
     "portraitData": "",
@@ -28,38 +28,42 @@
       "專案管理",
       "跨校協調",
       "數位行政",
-      "視覺設計"
+      "視覺設計",
+      "資源整合"
     ],
     "aboutLayout": "right-stack"
   },
   "metrics": [
     {
-      "value": "48",
-      "unit": "所",
-      "label": "大專校院服務範圍",
-      "note": "臺北市、新北市、基隆市、金門縣",
-      "color": "mint"
+      "value": "93",
+      "unit": "組",
+      "label": "跨校教師社群",
+      "note": "參與教師共計 562 人次，補助經費達 471 萬元",
+      "color": "mint",
+      "id": "1ed17eca-3526-42ae-ae3a-d1df0d572f9b"
     },
     {
       "value": "6,404",
       "unit": "人次",
-      "label": "教師專業成長活動參與",
-      "note": "111–115 年度・66 場主辦活動",
-      "color": "mint"
-    },
-    {
-      "value": "93",
-      "unit": "組",
-      "label": "跨校教師社群獲補助",
-      "note": "受理113組申請、核定補助93組，依社群執行情形調整行政流程及核銷規範，兼顧教師需求與經費運用效益",
-      "color": "blue",
-      "id": "1ed17eca-3526-42ae-ae3a-d1df0d572f9b"
+      "label": "教師專業成長活動",
+      "note": "辦理66場活動",
+      "color": "mint",
+      "id": "3aba1847-b86a-43f5-ac1d-96ced9840a7c"
     },
     {
       "value": "86",
       "unit": "人次",
       "label": "教師個別諮詢",
       "note": "依研究階段及專長媒合導師",
+      "color": "blue",
+      "id": "309cb092-293a-420e-8069-90c3becb9035"
+    },
+    {
+      "id": "3ede20ef-790b-40db-9a6a-86d85e2d9e45",
+      "value": "5,000+",
+      "unit": "人次",
+      "label": "全國性成果交流會",
+      "note": "累計協辦5屆，涵蓋9個學門",
       "color": "blue"
     }
   ],
@@ -101,48 +105,18 @@
   ],
   "projects": [
     {
-      "id": "base",
-      "title": "北部區域基地計畫",
-      "category": "專案管理",
-      "period": "111–115 年度",
-      "value": "300 萬",
-      "label": "年度計畫經費約",
-      "description": "年度計畫書撰擬、活動規劃、成果報告與跨校資源整合，每年計畫經費約300至310萬元。",
-      "detail": "因應不同教師與校型需求，從主題規劃、講師邀約、跨校協調、活動行政到成果整理，持續推進教師專業支持服務。",
+      "id": "5555a580-ef77-4d40-a80d-dcdc6fd1b32f",
+      "title": "電子報企劃與數位內容推廣",
+      "category": "數位應用",
+      "period": "112–115 年度",
+      "value": "",
+      "label": "",
+      "description": "為擴大教師專業成長資源的傳播效益，透過電子報整合教學研究、課程設計、學術倫理、計畫撰寫及教學升等等多元主題，提供大專校院教師持續取得專業知識的數位管道。",
+      "detail": "協助電子報內容企劃、跨校教學資源整合、網站資訊發布與瀏覽成效追蹤，將活動及研究成果轉化為可持續閱讀的線上資源。",
       "facts": [
-        "服務範圍涵蓋 48 所大專校院",
-        "累計主辦 66 場活動，6,404 參與人次",
-        "年度計畫經費約 300–310 萬元"
-      ]
-    },
-    {
-      "id": "community",
-      "title": "跨校教師社群與諮詢",
-      "category": "資源整合",
-      "period": "111–115 年度",
-      "value": "93 組",
-      "label": "核定社群補助",
-      "description": "社群徵件、外部審查、執行與核銷管理，並依教師研究需求媒合諮詢導師。",
-      "detail": "面對各社群行政需求及經費核銷差異，依實際執行情形調整作業流程與規範，兼顧教師需求與經費運用原則。",
-      "facts": [
-        "113 組社群申請，核定 93 組",
-        "社群補助經費累計 471 萬元",
-        "86 人次教師個別諮詢服務"
-      ]
-    },
-    {
-      "id": "conference",
-      "title": "全國性學門成果交流會",
-      "category": "學術活動",
-      "period": "111–115 年度",
-      "value": "1,925",
-      "label": "單屆最高參與人次",
-      "description": "協辦五屆實體及線上學術活動，涵蓋9個不同學門，單屆最高1,925人次；近三年度整體滿意度均達93%以上。",
-      "detail": "透過議程規劃、人力調度、跨單位協調與即時行政支援維持活動運作；製作具提醒及響鈴功能的線上計時工具，協助工作同仁掌握時程。",
-      "facts": [
-        "近三屆累計 4,761 參與人次",
-        "近三年度整體滿意度 93% 以上",
-        "最高滿意度 97.8%"
+        "累計發行：12 期",
+        "累計刊登：54 篇文章",
+        "累計瀏覽：逾 6.6 萬次"
       ]
     },
     {
@@ -150,18 +124,29 @@
       "title": "數位行政與評鑑支援",
       "category": "數位應用",
       "period": "現職期間",
-      "value": "數位",
-      "label": "以工具改善行政服務",
-      "description": "網站無障礙修訂、活動計時器、研發處自我評鑑、校級評鑑簡報及視覺傳達。",
-      "detail": "將教育科技、多媒體設計與行政需求結合，以資訊整理、視覺傳達、數位工具提升行政服務與溝通效率。",
+      "value": "",
+      "label": "以工具優化行政服務",
+      "description": "將教育科技、多媒體設計與行政需求結合，以資訊整理、視覺傳達、數位工具提升行政服務與溝通效率。",
+      "detail": "",
       "facts": [
         "網站維護與逐頁無障礙修訂",
-        "活動計時器：倒數、提醒與響鈴",
-        "活動主視覺、電子報、成果文宣、年節賀卡"
+        "協助秘書室製作年度 8 項節慶賀卡，每項節慶提供 2 款設計提案，全年共計 16 款。",
+        "支援研發處自我評鑑、校級評鑑簡報製作",
+        "跨單位製作視覺化架構圖"
       ]
     }
   ],
   "works": [
+    {
+      "id": "0f2c41ef-e029-40e7-a514-ae91e8f5629f",
+      "title": "校長推動本校永續發展概念架構圖",
+      "category": "組織架構圖",
+      "description": "",
+      "link": "",
+      "featured": false,
+      "image": "portfolio-assets/uploads/0f2c41ef-e029-40e7-a514-ae91e8f5629f-24c628df-3c93-4827-abde-69af7fa113c1.webp",
+      "thumbnail": "portfolio-assets/uploads/0f2c41ef-e029-40e7-a514-ae91e8f5629f-24c628df-3c93-4827-abde-69af7fa113c1.webp"
+    },
     {
       "id": "e9abff7a-fb4e-4eaf-9d55-58feb399c2bf",
       "title": "北區基地計畫夥伴合作與教師專業支持架構圖",
@@ -194,7 +179,7 @@
     },
     {
       "id": "f6fb26eb-0824-45fc-a12d-7c224886372b",
-      "title": "115_教師節",
+      "title": "2026 教師節賀卡",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/f6fb26eb-0824-45fc-a12d-7c224886372b.webp",
@@ -204,7 +189,7 @@
     },
     {
       "id": "31237410-6caf-451e-978b-d12f4e035a30",
-      "title": "115_父親節",
+      "title": "2026 父親節賀卡",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/31237410-6caf-451e-978b-d12f4e035a30.webp",
@@ -214,7 +199,7 @@
     },
     {
       "id": "d56c918b-79e7-4841-9d70-daf9506c3489",
-      "title": "115_母親節",
+      "title": "2026 母親節賀卡・一",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/d56c918b-79e7-4841-9d70-daf9506c3489.webp",
@@ -224,7 +209,7 @@
     },
     {
       "id": "75876b22-d98c-4a4f-8b25-530213b945ba",
-      "title": "115_端午節",
+      "title": "2026 端午節賀卡・一",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/75876b22-d98c-4a4f-8b25-530213b945ba.webp",
@@ -234,7 +219,7 @@
     },
     {
       "id": "37083e10-d9c9-4c0c-8b99-f649f3ec0559",
-      "title": "115_端午節",
+      "title": "2026 端午節賀卡・二",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/37083e10-d9c9-4c0c-8b99-f649f3ec0559.webp",
@@ -244,7 +229,7 @@
     },
     {
       "id": "7ec50180-9dfc-492c-910f-79d2424a8754",
-      "title": "114_農曆新年",
+      "title": "2025 農曆新年賀卡・一",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/7ec50180-9dfc-492c-910f-79d2424a8754.webp",
@@ -254,7 +239,7 @@
     },
     {
       "id": "ecfe4603-6cd1-49fa-8269-cd011f94108a",
-      "title": "114_農曆新年",
+      "title": "2025 農曆新年賀卡・二",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/ecfe4603-6cd1-49fa-8269-cd011f94108a.webp",
@@ -264,7 +249,7 @@
     },
     {
       "id": "d17ca1e6-726a-422f-b485-bbfb22d17f8c",
-      "title": "114_國曆新年",
+      "title": "2025 國曆新年賀卡・一",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/d17ca1e6-726a-422f-b485-bbfb22d17f8c.webp",
@@ -274,7 +259,7 @@
     },
     {
       "id": "72f239af-e6fe-4adc-8d06-c18646912fe1",
-      "title": "114_國曆新年",
+      "title": "2025 國曆新年賀卡・二",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/72f239af-e6fe-4adc-8d06-c18646912fe1.webp",
@@ -284,7 +269,7 @@
     },
     {
       "id": "3b39bfba-0bf4-4d8c-bfc0-8e10e4c294ff",
-      "title": "114_中秋節",
+      "title": "2025 中秋節賀卡・一",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/3b39bfba-0bf4-4d8c-bfc0-8e10e4c294ff.webp",
@@ -294,7 +279,7 @@
     },
     {
       "id": "f0132681-03ec-463e-80aa-ce203e23fd18",
-      "title": "114_中秋節",
+      "title": "2025 中秋節賀卡・二",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/f0132681-03ec-463e-80aa-ce203e23fd18.webp",
@@ -304,7 +289,7 @@
     },
     {
       "id": "d509c6a4-9997-4128-b398-6d7130049e07",
-      "title": "114_父親節",
+      "title": "2025 父親節賀卡・一",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/d509c6a4-9997-4128-b398-6d7130049e07.webp",
@@ -314,7 +299,7 @@
     },
     {
       "id": "9e43e558-2fde-4fc0-a727-0b81cb36a0ac",
-      "title": "114_父親節",
+      "title": "2025 父親節賀卡・二",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/9e43e558-2fde-4fc0-a727-0b81cb36a0ac.webp",
@@ -324,7 +309,7 @@
     },
     {
       "id": "ab482217-cfd4-4fed-b8a4-350a0c303a91",
-      "title": "114_母親節",
+      "title": "2025 母親節賀卡",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/ab482217-cfd4-4fed-b8a4-350a0c303a91.webp",
@@ -334,7 +319,7 @@
     },
     {
       "id": "fe65b8fa-9eb3-46b7-a41f-284b345c8d0b",
-      "title": "114_教師節",
+      "title": "2025 教師節賀卡",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/fe65b8fa-9eb3-46b7-a41f-284b345c8d0b.webp",
@@ -344,7 +329,7 @@
     },
     {
       "id": "a674a79f-fa90-4d58-bf34-603c9cf52e2c",
-      "title": "114_端午節",
+      "title": "2025 端午節賀卡",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/a674a79f-fa90-4d58-bf34-603c9cf52e2c.webp",
@@ -354,7 +339,7 @@
     },
     {
       "id": "9895b3a0-2427-4486-b571-5fba35346224",
-      "title": "113_農曆新年",
+      "title": "2024 農曆新年賀卡・一",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/9895b3a0-2427-4486-b571-5fba35346224.webp",
@@ -364,7 +349,7 @@
     },
     {
       "id": "618081ea-f085-4ae8-9408-dc4aed89c4c9",
-      "title": "113_農曆新年",
+      "title": "2024 農曆新年賀卡・二",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/618081ea-f085-4ae8-9408-dc4aed89c4c9.webp",
@@ -374,7 +359,7 @@
     },
     {
       "id": "8c7c7af9-5c77-46d1-9190-4937fefc61d2",
-      "title": "113_農曆新年",
+      "title": "2024 農曆新年賀卡・三",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/8c7c7af9-5c77-46d1-9190-4937fefc61d2.webp",
@@ -384,7 +369,7 @@
     },
     {
       "id": "224fbcf4-01e2-4687-a63f-4ba2e25a3651",
-      "title": "113_農曆新年",
+      "title": "2024 農曆新年賀卡・四",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/224fbcf4-01e2-4687-a63f-4ba2e25a3651.webp",
@@ -394,7 +379,7 @@
     },
     {
       "id": "26c6d7d6-886e-4afe-9d92-4af4d96c5e3f",
-      "title": "113_國曆新年",
+      "title": "2024 國曆新年賀卡・一",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/26c6d7d6-886e-4afe-9d92-4af4d96c5e3f.webp",
@@ -404,7 +389,7 @@
     },
     {
       "id": "67da09d8-9391-49ca-b8e9-aca3356d9157",
-      "title": "113_國曆新年",
+      "title": "2024 國曆新年賀卡・二",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/67da09d8-9391-49ca-b8e9-aca3356d9157.webp",
@@ -414,7 +399,7 @@
     },
     {
       "id": "199473cc-e2de-4427-8c48-7409f19fa86b",
-      "title": "113_聖誕節",
+      "title": "2024 聖誕節賀卡・一",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/199473cc-e2de-4427-8c48-7409f19fa86b.webp",
@@ -424,7 +409,7 @@
     },
     {
       "id": "cf2b6ad5-cf86-4aa1-9815-107d954a7279",
-      "title": "113_聖誕節",
+      "title": "2024 聖誕節賀卡・二",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/cf2b6ad5-cf86-4aa1-9815-107d954a7279.webp",
@@ -434,7 +419,7 @@
     },
     {
       "id": "b2774a56-6b2d-4b8b-b6f2-78e5d666cf13",
-      "title": "113_中秋節",
+      "title": "2024 中秋節賀卡",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/b2774a56-6b2d-4b8b-b6f2-78e5d666cf13.webp",
@@ -444,7 +429,7 @@
     },
     {
       "id": "0edc111e-5721-436f-acb7-d72d22fe7708",
-      "title": "113_教師節",
+      "title": "2024 教師節賀卡",
       "category": "節慶設計",
       "description": "",
       "image": "portfolio-assets/uploads/0edc111e-5721-436f-acb7-d72d22fe7708.webp",
@@ -473,16 +458,6 @@
       "featured": false
     },
     {
-      "id": "new-epoch",
-      "title": "新紀元",
-      "category": "平面設計",
-      "description": "字體與標誌設計之作品展示。",
-      "image": "portfolio-assets/new-epoch.webp",
-      "thumbnail": "portfolio-assets/new-epoch-thumb.webp",
-      "link": "",
-      "featured": false
-    },
-    {
       "id": "tiger-one",
       "title": "2022 虎年賀卡・一",
       "category": "節慶設計",
@@ -499,6 +474,16 @@
       "description": "以中式裝飾與節慶元素呈現新年祝福。",
       "image": "portfolio-assets/tiger-two.webp",
       "thumbnail": "portfolio-assets/tiger-two-thumb.webp",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "new-epoch",
+      "title": "新紀元",
+      "category": "平面設計",
+      "description": "字體與標誌設計之作品展示。",
+      "image": "portfolio-assets/new-epoch.webp",
+      "thumbnail": "portfolio-assets/new-epoch-thumb.webp",
       "link": "",
       "featured": false
     },
@@ -565,6 +550,20 @@
   ],
   "videos": [
     {
+      "id": "bbaca512-41c8-4f84-a3f1-f1d74d819de8",
+      "title": "學門成果交流會｜發表與講評計時",
+      "category": "多媒體應用",
+      "description": "基地計畫每年8月協辦教育部全國性教學實踐研究計畫學門成果交流會，為符合教育部需求以及發表審查規則，依成果發表及委員交流的時間規範，設計分階段倒數與鈴聲提示。",
+      "link": "https://tpr.ntue.edu.tw/var/file/53/1053/img/1210/503803561.html"
+    },
+    {
+      "id": "dc02738f-e52b-47de-988c-7074975720d9",
+      "title": "新進教師研習營｜世界咖啡館",
+      "category": "多媒體應用",
+      "description": "本校與北區基地國立臺北科技大學合作於115/09/02(三)辦理新進教師研習，為提升教師交流意願以及符合教育部需求，考量分組討論、輪替與交流流程，設計清楚的時間提醒及現場操作介面。",
+      "link": "https://tpr.ntue.edu.tw/var/file/53/1053/img/1210/434764042.html"
+    },
+    {
       "id": "project-dashboard",
       "title": "Excel 儀表板｜專案管理",
       "category": "研究分析",
@@ -594,24 +593,24 @@
     }
   ],
   "projectPage": {
-    "title": "執行成果",
+    "title": "五年執行成果",
     "subtitle": "111-115年度教育部教學實踐研究計畫北區基地計畫",
-    "caseTitle": "專案執行案例",
+    "caseTitle": "其他實務與貢獻",
     "note": ""
   },
   "theme": {
-    "background": "#101D22",
-    "ink": "#F0F7F5",
-    "muted": "#C0D6D3",
-    "accent": "#A6DFCB",
-    "second": "#A4CCE7",
-    "card": "#17272C",
-    "coverBg": "#101D22",
-    "coverBrush": "#A6DFCB",
-    "coverInk": "#FFFFFF",
+    "background": "#101d22",
+    "ink": "#f0f7f5",
+    "muted": "#c0d6d3",
+    "accent": "#a6dfcb",
+    "second": "#a4cce7",
+    "card": "#17272c",
+    "coverBg": "#101d22",
+    "coverBrush": "#a6dfcb",
+    "coverInk": "#ffffff",
     "radius": 14,
     "columns": 4,
-    "cases": "editorial",
+    "cases": "list",
     "coverMode": "original",
     "preset": "h",
     "text": "#F5FAF9",
@@ -622,14 +621,12 @@
     "coverImageData": ""
   },
   "contact": {
-    "title": "保持聯繫",
-    "intro": "歡迎交流高等教育行政、專案管理與數位設計。",
+    "title": "聯繫資訊",
+    "intro": "歡迎交流教育行政、專案管理與數位設計\n電子郵件：dushinyu@gmail.com",
     "email": "dushinyu@gmail.com",
     "phone": "",
     "location": "",
     "showEmail": false,
-    "links": [],
-    "emailLabel": "電子郵件聯繫",
-    "displayEmail": false
+    "links": []
   }
 }
